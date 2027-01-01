@@ -1,4 +1,6 @@
 const ACCOUNT = "lorenzofl0w", AWAY_MS = 7000, COUNT_S = 3;
+// The post that visitors open, and that their result quotes: X turns a post link at the end of the text into a quote.
+const QUOTED = "https://x.com/lorenzofl0w/status/2139084910392754250";
 import { PEOPLE } from "./people.js";
 import { isMan } from "./names.js";
 const LINES = ["You'd fight over who picks the movie.", "You'd fight over the last slice.", "You'd argue about the thermostat.",
@@ -394,7 +396,7 @@ function spin() {
       wide(who.name, found);
       $("result").hidden = false;
       $("result").scrollTop = 0;
-      $("result").dataset.text = `My 2027 celebrity crush is ${NAMES[found.person]} 😳 ${found.match}% match. Who is yours?\n${location.origin}${location.pathname}`;
+      $("result").dataset.text = `My 2027 celebrity crush is ${NAMES[found.person]} 😳 ${found.match}% match. Who is yours?\n${location.origin}${location.pathname}\n${QUOTED}`;
     }, STILL ? 0 : 1500);
   };
 }
