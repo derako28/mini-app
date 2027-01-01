@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2c1606">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'">
+<title>Who is your celebrity crush for 2027?</title>
+<meta name="description" content="Enter your name and birthday, spin the wheel. Just for fun.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23e0162b'/%3E%3Cpolygon fill='%23fff' points='32,50 17,20 47,20'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header>
+  <h1>Who is your celebrity crush for 2027?</h1>
+</header>
+<button type="button" id="sound" aria-pressed="true" aria-label="Sound">&#128266;</button>
+<form id="form" class="panel" novalidate>
+  <input id="name" maxlength="24" placeholder="Your name" aria-label="Your name" autocomplete="given-name">
+  <div class="row">
+    <select id="month" aria-label="Month of birth"><option value="">Month</option></select>
+    <select id="day" aria-label="Day of birth"><option value="">Day</option></select>
+    <select id="year" aria-label="Year of birth"><option value="">Year</option></select>
+  </div>
+  <button class="big" id="spin">Spin</button>
+  <p class="small">We don't save your data</p>
+</form>
+<a class="credit" href="credits.html">Photo credits</a>
+<section id="result" hidden aria-live="polite">
+  <a class="nick over" href="https://x.com/lorenzofl0w" target="_blank" rel="noopener">@lorenzofl0w</a>
+  <div class="reveal">
+    <canvas id="card" width="1080" height="1350"></canvas>
+    <canvas id="face" width="760" height="960"></canvas>
+    <div class="side">
+      <div class="info">
+        <a class="nick beside" href="https://x.com/lorenzofl0w" target="_blank" rel="noopener">@lorenzofl0w</a>
+        <p class="kicker" id="whose"></p>
+        <h2 id="crush"></h2>
+        <p class="percent"><b id="percent">0%</b> </p>
+        <ul id="stats"></ul>
+        <p class="line" id="line"></p>
+      </div>
+      <button class="big" id="post" type="button">Post my result</button>
+      <div class="two">
+        <button class="plain" id="save" type="button">Save picture</button>
+        <button class="plain" id="again" type="button">Spin again</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog id="gate">
+  <button type="button" class="close" id="gate-close" aria-label="Close">&times;</button>
+  <p class="kicker">2 quick steps</p>
+  <h2>Your crush is waiting</h2>
+  <div id="first">
+    <p>Paste the link of the @lorenzofl0w post that brought you here.</p>
+    <a class="open" id="open-post" href="https://x.com/lorenzofl0w" target="_blank" rel="noopener noreferrer">Open the post</a>
+    <input id="link" inputmode="url" autocomplete="off" spellcheck="false" placeholder="x.com/lorenzofl0w/status/&hellip;" aria-label="Post link">
+    <p class="small" id="note">On X tap Share, then Copy link.</p>
+    <button type="button" class="big" id="next" disabled>Next</button>
+  </div>
+  <div id="second" hidden>
+    <p>Follow @lorenzofl0w and the wheel spins.</p>
+    <button type="button" class="big" id="follow">Follow @lorenzofl0w</button>
+    <div id="count" role="timer" hidden></div>
+    <p class="small" id="wait" aria-live="polite"></p>
+  </div>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
