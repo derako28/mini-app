@@ -436,15 +436,26 @@ async function save() {
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
 $("save").addEventListener("click", save);
+// The picture goes to the clipboard, so that it can be pasted into the post. This has to start right at the click.
+async function copy(png) {
+  try {
+    await navigator.clipboard.write([new ClipboardItem({ "image/png": png })]);
+    return true;
+  } catch { return false; /* this browser does not let a page copy a picture */ }
+}
 $("post").addEventListener("click", async () => {
-  const text = $("result").dataset.text;
+  const text = $("result").dataset.text, png = picture(), copied = copy(png);
   // A phone can hand the picture straight to the X app; elsewhere the post opens and the picture is saved.
-  ready = new File([await picture()], "my-2027-crush.png", { type: "image/png" });
+  ready = new File([await png], "my-2027-crush.png", { type: "image/png" });
   if (matchMedia("(pointer: coarse)").matches && navigator.canShare?.({ files: [ready] })) {
     try { await navigator.share({ files: [ready], text }); } catch { /* closed by the visitor */ }
     return;
   }
+  const done = await copied;
   window.open(`https://x.com/intent/post?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+  if (done) return;
+  // Not copied: the picture is saved as a file instead.
+  $("paste").textContent = "The picture is saved: attach it to your post.";
   await save();
 });
 

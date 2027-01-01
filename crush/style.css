@@ -154,3 +154,7 @@ h1 { color: #fff6e6; font-weight: 800; }
   #post { font-size: 1.4rem; }
   .two .plain { min-height: 2.5rem; }
 }
+
+/* Pasting is for a computer; a phone hands the picture to the X app itself. */
+.paste { display: none; margin: 0.4rem 0 0; text-align: center; }
+@media (hover: hover) and (pointer: fine) { .paste { display: block; } }
