@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your 2027 Unhinged Horoscope</title>
+<meta name="description" content="Pick your birthday. Meet your main character and your most dangerous day of 2027.">
+<meta name="theme-color" content="#cec0f5">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your 2027 Unhinged Horoscope">
+<meta name="twitter:description" content="Pick your birthday. Meet your main character and your most dangerous day of 2027.">
+<meta name="twitter:image" content="https://whatswaiting.cloud/horoscope/card.jpg?v=13">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your 2027 Unhinged Horoscope">
+<meta property="og:description" content="Pick your birthday. Meet your main character and your most dangerous day of 2027.">
+<meta property="og:image" content="https://whatswaiting.cloud/horoscope/card.jpg?v=13">
+<meta property="og:url" content="https://whatswaiting.cloud/horoscope/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script>
+if(/(^|\.)whatswaiting\.cloud$/.test(location.hostname)){
+  const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-LR66SR9NWP';document.head.append(s);
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-LR66SR9NWP');
+}
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500..800&family=Shrikhand&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1f1430;--paper:#fffaf0;--bad:#c1121f;--low:0px;--show:Shrikhand,"Cooper Black",Georgia,serif}
+*{box-sizing:border-box;min-width:0;margin:0}[hidden]{display:none!important}
+html{background:#cec0f5}body{color:var(--ink);font:600 17px/1.35 "Bricolage Grotesque",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.show{font-family:var(--show);font-weight:400;line-height:1}
+button,input,select,a{font:inherit;color:inherit}button,select{cursor:pointer}button{touch-action:manipulation}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(pointer:coarse){:root{--low:56px}}
+main{position:relative;min-height:max(500px,100svh);overflow:clip;--c:#cec0f5}
+/* six panels, one mascot in each */
+#stage{position:absolute;inset:0;display:grid;grid-template-columns:repeat(6,1fr)}
+.panel{position:relative;overflow:hidden;isolation:isolate;border:0;padding:0;transition:filter .16s}.face{position:absolute;inset:0;overflow:hidden;background:var(--p)}.face:first-child{z-index:1}
+.panel img{position:absolute;left:50%;bottom:-3%;width:calc(min(23vw,54svh,90svh - 275px)*var(--z));height:auto;translate:calc(-50% + var(--x)) 0;transform-origin:50% 88%;transition:scale .2s cubic-bezier(.2,1.6,.4,1);pointer-events:none;-webkit-user-drag:none}
+#stage.pick .panel{filter:brightness(.42) saturate(.7)}#stage.pick .panel.lit{filter:none}#stage.pick .lit img{scale:1.13}
+@media(hover:hover){.panel:hover img{scale:1.05}}
+.panel:focus-visible{outline-offset:-6px}
+/* words */
+#intro{position:relative;z-index:2;display:grid;justify-items:center;text-align:center;gap:14px;padding:max(18px,5svh) 16px 0;pointer-events:none;transition:opacity .2s}#intro>*{pointer-events:auto}#intro.off{opacity:0}#intro.off *{pointer-events:none}
+h1{font-size:min(8.3vw,calc(15.4svh - 20px));line-height:.94;pointer-events:none!important}
+.lead{font-size:clamp(17px,min(1.7vw,2.9svh),25px);font-weight:700}
+#f{display:flex;gap:8px;padding:8px;background:var(--ink);border-radius:18px;width:min(520px,100%)}
+select{appearance:none;-webkit-appearance:none;color:var(--ink);border:0;border-radius:11px;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231f1430' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center/12px;height:54px;padding:0 28px 0 14px;font-weight:750;font-size:18px}
+.mo{flex:1.7}.da{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 20px;border:0;border-radius:12px;background:var(--ink);color:var(--paper);font-weight:800;text-decoration:none;white-space:nowrap}
+.btn:active{translate:0 2px}.btn:disabled{opacity:.5}#go{background:#ffcf3f;color:var(--ink);min-height:54px;font-size:18px}
+#f :focus-visible{outline-color:#ffcf3f}
+#hint{background:var(--paper);border-radius:8px;padding:5px 12px;font-weight:750;color:var(--bad)}#hint:empty{display:none}
+.foot{position:absolute;z-index:2;left:0;right:0;bottom:6px;text-align:center;font-size:13px;font-weight:700;pointer-events:none}.foot a{pointer-events:auto}
+#wait{position:absolute;z-index:3;left:0;right:0;top:12svh;text-align:center;color:var(--paper);font:400 min(7vw,64px)/1.05 var(--show);pointer-events:none;padding:0 12px}
+.by{font-weight:800;text-decoration:none;white-space:nowrap}
+/* the reading */
+#out{position:relative;z-index:4;background:var(--c);min-height:max(500px,100svh);display:grid;overflow:clip}
+#hero{height:auto;scale:var(--z,1);translate:calc(var(--x,0%) - 2.5%) 0;transform-origin:50% 88%;-webkit-user-drag:none}#txt>:not(#hero){position:relative;z-index:1}
+.dates{display:flex;gap:6px;align-items:center;font-weight:750}.dates select{height:44px;font-size:16px;background-color:#fffaf0b8;border-radius:10px;flex:none}
+#sign{line-height:.92}#as{white-space:nowrap;line-height:1.12}
+#who{line-height:1.25}#who b{font-weight:800}
+#quote{position:relative;background:var(--paper);border-radius:20px;padding:12px 16px;font-weight:750;text-wrap:balance}
+#quote::before{content:"";position:absolute;width:20px;height:20px;background:inherit;rotate:45deg;border-radius:3px}
+/* one card, three plain rows: a picture, what it is, what it says */
+#card{background:var(--paper);width:100%;text-align:left}.r{display:flex;align-items:center}.r+.r{border-top:2px solid #1f143017}.t{flex:none;border-radius:12px;overflow:hidden;text-align:center;aspect-ratio:1;display:grid;place-items:center}.t svg{width:62%;fill:var(--ink)}.bolt{background:#ffcf3f}.trap{background:var(--ink)}.trap svg{fill:#ffcf3f}
+#leaf{background:#fff;box-shadow:inset 0 0 0 2px #1f143026;align-content:space-between;line-height:1.1}#leaf i{width:100%;font-style:normal;font-weight:800;background:var(--bad);color:#fff}#leaf b{font:400 1em/1 var(--show)}#leaf span{font-weight:750}
+h3{font:800 1em/1.2 "Bricolage Grotesque",Arial,sans-serif;color:var(--bad)}.r p{font-weight:700;line-height:1.22;text-wrap:pretty}
+.cta{display:flex}#keep{background:var(--paper);color:var(--ink);gap:.5em}#keep svg{width:1.25em;fill:currentColor}
+#share{background:var(--ink)}
+@media(min-aspect-ratio:1001/1000){
+#txt>.jump{display:none}.cta .jump{align-self:center;margin-left:calc(.6*var(--u));font-size:calc(1.6*var(--u))}
+#app .by,#app #txt>.by{position:absolute;z-index:5;top:14px;right:16px;font-size:17px;line-height:1;padding:11px 15px;border-radius:99px;background:var(--ink);color:var(--paper)}
+#out{--u:min(1vw,1.62svh);grid-template:1fr/46% 1fr;align-items:center}
+#hero{grid-area:1/1;position:absolute;left:calc(23vw - min(54vw,86svh)/2);bottom:-11svh;width:min(54vw,86svh)}
+#txt{grid-area:1/2;padding:calc(1.1*var(--u)) calc(4*var(--u)) calc(1.1*var(--u)) 0;display:grid;gap:calc(1.3*var(--u));justify-items:start;width:min(100%,calc(56*var(--u)))}
+#sign{font-size:calc(7.6*var(--u))}#as{font-size:calc(3.4*var(--u))}#name{display:grid;gap:calc(.3*var(--u))}
+#quote{font-size:calc(1.75*var(--u));padding:calc(1*var(--u)) calc(1.6*var(--u));line-height:1.25}#quote::before{left:-7px;top:50%;translate:0 -50%}#who{font-size:calc(1.6*var(--u))}
+#card{border-radius:calc(1.8*var(--u));padding:calc(.4*var(--u)) calc(1.6*var(--u))}.r{gap:calc(1.6*var(--u));padding:calc(1.1*var(--u)) 0}.t{width:calc(6.2*var(--u))}#leaf i{font-size:calc(1*var(--u));padding:calc(.12*var(--u))}#leaf b{font-size:calc(2.9*var(--u))}#leaf span{font-size:calc(.85*var(--u));padding-bottom:calc(.4*var(--u))}
+.r h3{font-size:calc(1.4*var(--u))}.r p{font-size:calc(1.75*var(--u));margin-top:calc(.2*var(--u))}
+.cta{gap:calc(1.2*var(--u))}.cta .btn{min-height:calc(4.6*var(--u));font-size:calc(1.6*var(--u));padding:0 calc(2.4*var(--u))}
+}
+@media(max-aspect-ratio:1/1){
+#stage{grid-template:calc((100% - var(--low)*.55)/2) 1fr/repeat(3,1fr)}
+main{--half:102px;--h:min(calc((50svh - var(--low)*.275 - var(--half))*1.19),calc(46vw*1.333))}
+.panel img{width:calc(var(--h)*var(--z)*.75);bottom:auto;top:calc((100% - var(--half))/2 - var(--h)*var(--z)*.52)}.panel:nth-child(n+4) img{top:calc((100% + var(--half) - var(--low))/2 - var(--h)*var(--z)*.485)}
+#intro{position:absolute;left:0;right:0;top:calc((100% - var(--low)*.55)/2);translate:0 -50%;background:var(--ink);color:var(--paper);padding:14px 10px 14px;gap:8px}
+h1{font-size:min(8.6vw,62px);white-space:nowrap}.lead{font-size:min(4.2vw,21px)}#f{padding:0;border-radius:0;background:none;margin-top:2px;width:min(480px,100%)}#hint{padding:3px 10px;font-size:15px}
+select{padding:0 24px 0 11px}#go{padding:0 15px;font-size:17px}
+.foot{display:none}
+.cta .jump{display:none}#txt>.jump{order:6;justify-self:center;font-size:18px;padding:14px 10px 4px}
+.by{font-size:15px;line-height:1.1;padding:5px 12px;margin:-6px 0 -5px}#app #txt>.by{justify-self:center;grid-row:1;margin:-6px 0 0;z-index:2}
+#wait{top:50%;translate:0 -50%;font-size:min(10vw,58px)}
+#out{align-content:start;padding:12px 16px 0}
+#txt{display:grid;grid-template-columns:50% 1fr;column-gap:8px}#txt>*{grid-column:1/3}
+.dates{order:6;justify-content:center;font-size:15px;margin:14px 0 4px}#card{order:5}.cta{order:7}.dates select{height:38px;padding:0 24px 0 10px;background-position:right 8px center}
+#name{text-align:center;grid-row:2}#sign{font-size:min(15vw,92px)}#as{font-size:min(6.5vw,44px)}
+#hero{grid-column:1!important;grid-row:3/5;justify-self:center;width:min(72vw,41.5svh);max-width:none;margin:calc(min(72vw,41.5svh)*-.16) calc(min(72vw,41.5svh)*-.2) calc(min(72vw,41.5svh)*-.13)}
+#quote{grid-column:2!important;grid-row:4;align-self:start;margin-top:8px;font-size:min(4.4vw,24px);line-height:1.22}#quote::before{left:-6px;top:16px}
+#who{grid-column:2!important;grid-row:3;font-size:min(3.8vw,20px);padding-left:4px;align-self:end}#who span,#who b{display:block}
+#card{border-radius:18px;padding:2px 14px}.r{gap:14px;padding:11px 0}.t{width:66px}#leaf i{font-size:11px;padding:1px}#leaf b{font-size:31px}#leaf span{font-size:9.5px;padding-bottom:4px}
+.r h3{font-size:min(3.9vw,20px)}.r p{font-size:min(4.4vw,24px);margin-top:1px}
+/* the buttons stay in sight; the plain colour under them also covers the strip that the X app hides */
+.cta{position:sticky!important;bottom:0;z-index:3!important;gap:8px;margin:0 -16px;padding:10px 16px calc(8px + var(--low));background:var(--c)}.cta .btn{min-height:54px;font-size:min(4.3vw,20px);padding:0 8px}#share{flex:1.45}#keep{flex:1}
+}
+@media(max-aspect-ratio:1/1) and (min-height:760px){.r{padding:15px 0}}
+/* the long forecast under the first screen */
+.jump{font-weight:800;text-underline-offset:4px;display:inline-flex;align-items:center;gap:.35em;white-space:nowrap}.jump svg{width:1.1em;fill:currentColor}
+#more{position:relative;z-index:4;background:var(--c);padding:clamp(28px,5vw,72px) 16px calc(28px + var(--low))}.in{max-width:1080px;margin:auto}
+#more h2{font-size:clamp(33px,5vw,62px);line-height:1;text-wrap:balance}#more h2:not(#mh){margin-top:clamp(44px,6vw,80px)}
+#sky{font-size:clamp(18px,1.9vw,23px);line-height:1.42;max-width:38em;margin-top:16px;text-wrap:pretty}
+#topics{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;margin-top:clamp(20px,3vw,36px);background:var(--paper);border-radius:22px;padding:8px clamp(18px,3vw,36px)}
+.tp{padding:22px 0}.tp:nth-child(n+3){border-top:2px solid #1f143017}.tp div{display:flex;align-items:center;justify-content:space-between;gap:12px}.tp h3{font-size:21px}.tp p{margin-top:8px;font-size:18px;line-height:1.36;text-wrap:pretty}
+.dots{display:flex;gap:5px}.dots i{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--ink)}.dots i.on{background:#ffcf3f}
+#months{list-style:none;padding:0;margin-top:clamp(14px,2vw,26px);display:grid;grid-template:repeat(6,auto)/1fr 1fr;grid-auto-flow:column;column-gap:44px}
+#months li{display:grid;grid-template-columns:76px 1fr;gap:0 14px;padding:15px 0;border-top:2px solid #1f143038;align-content:start}#months li>b{font:400 29px/1 var(--show)}#months p{font-size:17.5px;line-height:1.35;text-wrap:pretty}
+.tag{display:block;width:fit-content;font-size:14px;font-weight:800;line-height:1.2;padding:4px 9px;border-radius:7px;margin:1px 0 6px;background:#fffaf0a8}.tag.no{background:var(--bad);color:#fff}.tag.yes{background:var(--ink);color:#ffcf3f}
+#match{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(16px,2vw,28px)}.mt{background:var(--p);border-radius:22px;display:grid;grid-template-columns:38% 1fr;gap:16px;align-items:center;overflow:hidden;min-height:230px;box-shadow:0 0 0 3px var(--ink)}.mt img{width:128%;height:auto;margin:14px -14% -22%;align-self:end}.mt div{padding:20px 20px 20px 0}.mt h3{color:var(--ink);font-size:16px}.mt b{display:block;font:400 clamp(28px,3vw,38px)/1.05 var(--show);margin:2px 0 8px}.mt p{font-size:17px;line-height:1.35;text-wrap:pretty}
+#luck{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);color:var(--paper);border-radius:22px;margin-top:clamp(16px,2vw,28px);padding:22px clamp(18px,3vw,32px);gap:24px}#luck dt{font-weight:800;color:#ffcf3f;font-size:16px}#luck dd{margin:5px 0 0;font-weight:750;font-size:20px;line-height:1.25;text-wrap:balance}
+.end{display:grid;justify-items:center;gap:16px;text-align:center;margin-top:clamp(36px,5vw,60px)}.end .btn{min-height:58px;font-size:19px;padding:0 30px}
+@media(max-width:760px){#topics,#match{grid-template-columns:1fr}#months{grid-template:none/1fr;grid-auto-flow:row}.tp{padding:18px 0}.tp+.tp{border-top:2px solid #1f143017}#months li{grid-template-columns:62px 1fr}#months li>b{font-size:25px}#luck{grid-template-columns:1fr 1fr;gap:20px 16px}#luck dd{font-size:18px}.mt{min-height:200px}.end .btn{width:100%}}
+@media(max-width:350px){#luck{padding:20px 14px;gap:18px 10px}#luck dd{font-size:16px}.mt{gap:10px}.mt div{padding-right:12px}.mt b{font-size:23px}}
+/* windows */
+dialog{margin:auto;width:min(560px,calc(100vw - 28px));max-height:calc(var(--vh,100svh) - 24px);overflow-y:auto;border:0;border-radius:20px;padding:22px;background:var(--paper);color:var(--ink)}
+dialog::backdrop{background:#1f1430c4}html:has(dialog[open]){overflow:hidden}
+dialog h2{font-size:28px}dialog p{margin-top:10px}#gt:focus{outline:0}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+.top{display:flex;gap:14px;justify-content:space-between;align-items:flex-start}.shut,.quiet{background:#1f143014;color:var(--ink)}.shut{min-height:42px;padding:0 14px}
+.paste{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.paste input{flex:1 1 230px;height:52px;border:2px solid var(--ink);border-radius:12px;background:#fff;padding:0 14px}
+#find{font-weight:800;display:inline-block;padding:10px 0;margin:-10px 0;white-space:nowrap}#s1.bad{--m:var(--bad)}#s1.ok{--m:#17652a}#s1.bad input,#s1.ok input{border-color:var(--m)}#s1.bad #err,#s1.ok #err{color:var(--m);font-weight:750}
+#soon{font-weight:750;color:var(--bad)}
+.seg{display:inline-flex;gap:4px;padding:4px;background:#1f143014;border-radius:99px;margin-top:12px}.seg button{border:0;background:none;border-radius:99px;padding:7px 16px;font-weight:750}.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.frame{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;margin-top:12px;height:clamp(200px,calc(100svh - 370px),470px)}#pic{max-width:100%;max-height:100%;border-radius:12px}#pic:not([src]){visibility:hidden}
+#say{font-size:15px}
+@media(pointer:coarse){html.kb #gate{margin-block:calc(var(--vt,0px) + 12px) auto;padding:16px}html.kb #gate h2{font-size:22px}
+dialog::backdrop{background:none}html:has(dialog[open]),html:has(dialog[open]) body{background:#3a2f4c}html:has(dialog[open]) main{opacity:.25}}
+</style></head><body>
+<main id="app">
+<div id="stage"></div>
+<div id="intro"><a class="by" href="https://x.com/0xKlim_" target="_blank" rel="noopener">@0xKlim_</a><h1>Your 2027<br>Unhinged Horoscope</h1><p class="lead">Pick your birthday. Meet your main character.</p>
+<form id="f" novalidate><select id="mo" class="mo" aria-label="Month"></select><select id="da" class="da" aria-label="Day"></select><button class="btn" id="go">Tell me</button></form><div id="hint" role="status"></div></div>
+<p class="foot"><span>Just for fun. The stars were not consulted. </span><a href="https://x.com/0xKlim_" target="_blank" rel="noopener">@0xKlim_</a></p>
+<p id="wait" hidden role="status">Choosing your<br>main character</p>
+<section id="out" hidden aria-live="polite"><div id="txt">
+<a class="by" href="https://x.com/0xKlim_" target="_blank" rel="noopener">@0xKlim_</a>
+<div class="dates"><span>Born</span><select id="mo2" aria-label="Month"></select><select id="da2" aria-label="Day"></select></div>
+<div id="name"><h2 id="sign"></h2><p id="as" class="show"></p></div>
+<img id="hero" alt=""><p id="who"><span>Your main character:</span> <b></b></p><p id="quote"></p>
+<div id="card"><div class="r" id="day"><div id="leaf" class="t"><i></i><b></b><span></span></div><div><h3>Your most dangerous day</h3><p id="warn"></p></div></div>
+<div class="r"><div class="t bolt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 4 14h6.5L9.5 22 20 9.5h-7z"/></svg></div><div><h3>Your superpower</h3><p id="power"></p></div></div>
+<div class="r"><div class="t trap"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.5 23 21H1ZM10.8 9h2.4v6h-2.4zM10.8 16.6h2.4V19h-2.4z"/></svg></div><div><h3>Your trap</h3><p id="trap"></p></div></div></div>
+<a class="jump" href="#more">Read the full forecast <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 4h2.6v11.2l4.3-4.3 1.9 1.9L12 20.3l-7.5-7.5 1.9-1.9 4.3 4.3z"/></svg></a>
+<div class="cta"><button class="btn" id="share">Post my horoscope</button><button class="btn" id="keep"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 3h2.6v9.2l3.3-3.3 1.9 1.9L12 17.3l-6.5-6.5 1.9-1.9 3.3 3.3zM4 19h16v2.6H4z"/></svg><span>Download</span></button><a class="jump" href="#more">Full forecast <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 4h2.6v11.2l4.3-4.3 1.9 1.9L12 20.3l-7.5-7.5 1.9-1.9 4.3 4.3z"/></svg></a></div>
+</div></section>
+<section id="more" hidden><div class="in">
+<h2 id="mh"></h2><p id="sky"></p>
+<div id="topics"></div>
+<h2>Month by month</h2><ol id="months"></ol>
+<h2>Your people</h2><div id="match"></div>
+<h2>Your luck, officially</h2><dl id="luck"></dl>
+<div class="end"><p>Real planets. Made-up consequences.</p><button class="btn" id="share2">Post my horoscope</button></div>
+</div></section>
+</main>
+<dialog id="gate" aria-labelledby="gt"><div class="top"><h2 id="gt" tabindex="-1"></h2><button class="btn shut">Close</button></div>
+<form id="s1" novalidate><p id="paste"></p><div class="paste"><input id="link" type="url" inputmode="url" autocomplete="off" autocorrect="off" enterkeyhint="go" aria-label="Post link" aria-describedby="err"><button class="btn" id="go1">Show my 2027</button></div><p><span id="err" role="status"></span> <a id="find" target="_blank" rel="noopener">Find the post</a></p></form>
+<div id="s2" hidden><p id="ask"></p><p id="soon" role="status" hidden></p><div class="row" style="justify-content:flex-start;margin-top:18px"><a class="btn" id="follow" target="_blank" rel="noopener"></a><button class="btn quiet" id="back" hidden>I’m back, show my 2027</button></div></div></dialog>
+<dialog id="post" aria-labelledby="pp"><div class="top"><h2 id="pp">Post my horoscope</h2><button class="btn shut">Close</button></div><div class="seg" role="group" aria-label="Picture shape"><button data-f="tall">Phone</button><button data-f="wide">Desktop</button></div><div class="frame"><img id="pic" alt=""></div><p id="say" role="status"></p><div class="row"><button class="btn" id="cx">Copy image and open X</button><button class="btn quiet" id="dl">Download image</button><a class="btn" id="ox" target="_blank" rel="noopener" hidden>Open X</a></div></dialog>
+<script type="module">
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,touch=matchMedia('(pointer:coarse)').matches;
+/* ---------- the words. "as" goes after the sign: Scorpio + "on Read" ---------- */
+const CAST=[
+{id:'aries',name:'The Hotheaded Ram',
+as:`With a Megaphone
+Without Supervision
+on a Dare
+Against the Advice
+in Round Three
+With No Brakes
+on Five Red Lights
+With a Point to Prove
+in the Left Lane
+Off the Leash`.split('\n'),
+quotes:`I'm not yelling. This is my inside voice.
+I don't have a plan. I have momentum.
+I didn't start it. I started it better.
+Patience is a virtue. So is a horn.
+I raced a stranger today. They were walking.
+Rules are for people who read signs.
+I'm calm. Look how fast I'm calm.
+I saw a red flag and thought: parade.
+I apologized first. I won that too.
+I don't need directions. I need a head start.
+I was told to wait. I heard "go."`.split('\n'),
+powers:`Talking your way into places with no list
+Winning an argument with an automated phone menu
+Turning a bad idea into a great story
+Finding the shortest line and making it shorter
+Assembling furniture without the manual, or the screws
+Getting a refund before you finish the sentence
+Starting a slow clap that actually works
+Opening any jar out of pure spite`.split('\n'),
+traps:`You will fight a parking meter and lose twice
+You will race a kid on a scooter. Heartbreak follows
+You will honk at someone from your own office
+You will say "how hard can it be" near a power tool
+You will quit a board game you were winning
+You will join a run club to beat them, not to join them
+You will send the email, then read the email
+You will challenge a vending machine and lose $4`.split('\n')},
+{id:'taurus',name:'The Sleepy Bull',
+as:`on Airplane Mode
+on Snooze
+in a Bathrobe
+Running on 4%
+Out of Office
+on Low Power Mode
+Under a Weighted Blanket
+on Melatonin
+Still Buffering
+With a Donut
+in Sweatpants
+on Do Not Disturb`.split('\n'),
+quotes:`I didn't miss the deadline. I let it pass.
+My 5-year plan is a nap with chapters.
+I'm not ignoring you. I'm ignoring everyone.
+Hustle culture called. I let it ring.
+I set 9 alarms. We are all just friends now.
+This could have been an email. The email could have been nothing.
+I'll circle back. The circle is very large.
+I'm not stubborn. I'm just right and lying down.
+My love language is canceled plans.
+I'm on my way. I am in bed.
+I manifested a couch. Couch came.
+Rest is productive. I'm basically a CEO.
+I read the terms: I don't have to go.
+Let's touch base never.
+I do have the energy. I'm saving it for snacks.
+New year, same hoodie.`.split('\n'),
+powers:`Falling asleep before the argument starts
+Leaving a party without one single goodbye
+Making "I'll think about it" last 9 months
+Turning any chair into a bed
+Outlasting problems by not looking at them
+Winning every fight by replying "k"
+Being unavailable in 14 different apps
+Getting refunds through pure silence
+Finding the one good parking spot, then napping in it
+Knowing exactly which meetings don't need you
+Being calm in a crisis you haven't noticed yet
+Making leftovers feel like a plan`.split('\n'),
+traps:`"Just five more minutes" will cost you a flight
+You will subscribe to a gym and visit it once, for the bathroom
+Your couch will learn your shape and testify
+You will say "remind me later" to a smoke detector
+One "quick nap" ends on a different day
+You will miss a sale you waited 11 months for
+Your unread texts will form a government
+You will order delivery from a place across the street
+The laundry chair will need its own zip code
+You will watch a 4-hour video about being productive
+You will agree to brunch, then remember mornings
+Autoplay will raise you`.split('\n')},
+{id:'gemini',name:'The Gossip Twins',
+as:`in the Group Chat
+With 90 Open Tabs
+on Two Phones
+With Both Opinions
+With Your Password
+Typing...
+on Speakerphone
+With the Screenshots
+Mid-Sentence
+in Two Places at Once`.split('\n'),
+quotes:`I'm not gossiping. I'm doing journalism.
+I agree with myself, and so do I.
+I told one person. Per platform.
+I changed my mind while you were blinking.
+Don't tell anyone, but I told everyone.
+We need to talk. Mostly me.
+I have two moods, and they don't get along.
+I can keep a secret. It's the group that can't.
+I only heard half of it, so I wrote the rest.
+I was going to text back, but I had a podcast.
+Sleep is just a tab I closed.`.split('\n'),
+powers:`Remembering gossip better than your own address
+Making best friends in a bathroom line
+Reading a text upside down from across the table
+Holding three conversations and winning two
+Guessing Wi-Fi passwords on the third try
+Finding anyone's cousin on Instagram in 40 seconds
+Convincing four adults to go to a second location
+Knowing how the story ends before it happens`.split('\n'),
+traps:`You will text the group chat about someone in the group chat
+You will start a podcast. It will have one episode
+You will send a voice memo that has chapters
+You will tell the same secret to the same person, twice
+You will be caught screenshotting. By the screenshot
+You will make two plans for Friday and attend neither
+You will like your own post from the wrong account
+You will learn 40% of Italian and use it on a waiter`.split('\n')},
+{id:'cancer',name:'The Dramatic Crab',
+as:`in the Feels
+Mid-Breakdown
+With Mascara On
+on the Bathroom Floor
+With a Sad Playlist
+in a Shell
+With Ice Cream
+on the Verge
+in a Blanket Cape
+Crying in the Car
+With a Monologue
+After One Text`.split('\n'),
+quotes:`I'm fine. Dim the lights and ask me again.
+I'm not crying. I'm rebranding.
+They said "k." I have lost everything.
+I don't overreact. I pre-react.
+I need space. Follow me and ask why.
+This is my villain era. I need a nap first.
+When in doubt, go sideways.
+I already forgave you in the shower. Twice.
+I had one bad day in 2016. I'm still in it.
+Cancel everything. My soup was cold.
+I'm low maintenance. I'm just loud about it.
+I wrote you a letter. It has a sequel.
+My tears are waterproof. My mascara isn't.
+Nobody asked, so I'll start from the beginning.
+I'm over it. Here are 40 slides.
+Leave me alone. Not like that.`.split('\n'),
+powers:`Crying on cue at any customer service desk
+Walking sideways out of any conversation
+Turning a paper cut into a trilogy
+Making a grocery store feel like a movie ending
+Getting an apology from someone who did nothing
+Finding the saddest song in under 3 seconds
+Leaving a room so well that people clap
+Predicting breakups from one emoji
+Finishing a pint of ice cream before the feeling ends
+Hearing a tone in a text message
+Canceling plans with a voice that deserves an award
+Looking stunning in rear-view mirror lighting`.split('\n'),
+traps:`You will rehearse a fight and lose it anyway
+You will read "sounds good" 19 times for clues
+You will quit by email, then need your charger back
+You will storm out and forget your keys
+You will hide in your shell and miss dessert
+You will delete the app, then download it by dessert
+You will post a vague quote and your aunt will call
+You will cry at the gym and set a personal record
+You will block someone, then check if they noticed
+Your dramatic exit will be a pull door
+You will tell a barista everything. There is a line
+You will cut the onions and blame the onions`.split('\n')},
+{id:'leo',name:'The Main Event Lion',
+as:`in Good Lighting
+on the Red Carpet
+With an Entrance
+on the Main Stage
+With a Ring Light
+After a Blowout
+With an Entourage
+in Faux Fur
+at Golden Hour
+With a Standing Ovation`.split('\n'),
+quotes:`I didn't interrupt. I improved the scene.
+I'm not late. I'm the headliner.
+Enough about me. What do you think of me?
+I don't need attention. I need better attention.
+I took 87 photos. They're all of my good side.
+I cry beautifully and I'd like a witness.
+Humble? I'm the best at it.
+I came for the cake. I stayed for the toast about me.
+My hair has its own calendar.
+I'm happy for you. I'd be happier for me.
+I'd like to thank everyone who looked.`.split('\n'),
+powers:`Looking good in a driver's license photo
+Finding the one flattering light in a basement
+Turning a Tuesday errand into a premiere
+Getting strangers to take 30 photos and smile about it
+Making a karaoke bar feel like the Super Bowl
+Entering any room as if the music just started
+Giving compliments so good people frame them
+Being remembered at a party you left at nine`.split('\n'),
+traps:`You will propose a toast at someone else's wedding
+You will wave at a camera. It is a speed camera
+Your "candid" photo will take an hour and two assistants
+You will buy a hat that needs its own seat
+You will go live by accident, brushing your teeth
+You will throw a birthday week. In the wrong month
+You will ask who's paparazzi. It is Google Street View
+Your blowout will meet a leaf blower`.split('\n')},
+{id:'virgo',name:'The Spotless Perfectionist',
+as:`With a Label Maker
+in Rubber Gloves
+With a Backup Plan
+on Draft Eleven
+With a Clipboard
+in Clean Sheets
+With Hand Sanitizer
+Three Hours Early
+With Constructive Notes
+in Alphabetical Order`.split('\n'),
+quotes:`I'm relaxed. I scheduled it from 4 to 4:15.
+I'm not controlling. You're holding it wrong.
+I cleaned before the cleaner came. She cried.
+My spices are alphabetical. My feelings are not.
+I don't nag. I send reminders with my voice.
+I found a typo in your apology.
+I made a list of my lists.
+It's fine. It's fine. I'll redo it tonight.
+I packed for the weekend. In March.
+I love surprises I planned myself.
+I don't have a junk drawer. I have a confession.`.split('\n'),
+powers:`Loading a dishwasher like it's a museum
+Spotting a crooked frame from the highway
+Having a stain pen, a snack and a spare you
+Finding the one typo on a menu
+Packing a whole week into a carry-on
+Remembering where everyone else left their keys
+Turning a messy closet into a boutique
+Knowing which Tupperware lid goes with what`.split('\n'),
+traps:`You will redo a load of dishes at someone else's house
+You will reorganize the magazines at the dentist
+You will read all the reviews and the store will close
+You will iron something that says "do not iron"
+You will clean to calm down and find 2014
+You will proofread a love letter in red pen
+You will organize the junk drawer and lose the scissors forever
+You will arrive so early that you help set up the chairs`.split('\n')},
+{id:'libra',name:'The Undecided Scales',
+as:`on the Fence
+Between Two Menus
+With Pros and Cons
+Pending Approval
+With 14 Drafts
+in Both Outfits
+Asking for a Friend
+on Second Thought
+With a Tie Score
+Still Deciding`.split('\n'),
+quotes:`I've made up my mind. Both of them.
+I'm fine with either. Not that one.
+I flipped a coin. Now I'm fighting with the coin.
+I love this. Do I? What did you get?
+I said yes to be polite and no to be safe.
+I don't take sides. I take notes from both.
+I'll have what she's having. Wait. No.
+It's not that deep. Let me explain for an hour.
+I weighed my options. They gained weight.
+I'm impartial. Mostly toward the cupcake.
+My gut says yes. My other gut wants to talk.`.split('\n'),
+powers:`Ending other people's fights with one brunch
+Seeing both sides of a pizza
+Making a dinner table look like a magazine
+Splitting a check nine ways without crying
+Flirting by accident and with great manners
+Picking the perfect gift, after 6 returns
+Making two exes laugh at the same party
+Sounding neutral while choosing violence`.split('\n'),
+traps:`You will order last and regret it first
+You will ask 11 people and do what the 12th said
+You will spend 40 minutes choosing a 20-minute show
+You will buy both. Neither will fit
+You will be the judge in a chili contest. Friendships end
+You will hold the door so long you get a job there
+You will text "either works!" and then cry
+You will paint a wall in five samples and move out`.split('\n')},
+{id:'scorpio',name:'The Unbothered Scorpion',
+as:`With Boundaries
+on Mute
+in a Blazer
+Without Comment
+With Receipts
+Behind Sunglasses
+on Read
+With a Better Offer
+Above Small Talk
+With Notes
+at the Good Table
+Not Taking Questions`.split('\n'),
+quotes:`I'm not judging you. I finished judging you.
+I left you on read as a courtesy.
+I don't hold grudges. I archive them.
+My silence was the feedback.
+I have a type. It's quiet.
+I forgive, but I keep the spreadsheet.
+I didn't change. I raised my prices.
+Per my last look.
+I'd agree with you, but then we'd both be wrong.
+I wasn't late. You were early and loud.
+Standards aren't high. You're standing low.
+I heard you. I chose the espresso.
+I don't do drama. I do the reviews.
+Small talk is a tax and I'm exempt.
+That's a no with excellent posture.
+I came, I saw, I left before the speeches.`.split('\n'),
+powers:`Ending conversations with one eyebrow
+Spotting a liar by their loafers
+Saying no without a follow-up paragraph
+Making a $14 velvet blazer look inherited
+Leaving first and being missed most
+Remembering exactly who didn't Venmo you back
+Getting the corner booth with no reservation
+Reading a whole room and closing the book
+Winning arguments you were not part of
+Turning "per my last email" into a weapon
+Looking expensive in a parking lot
+Knowing which friend is about to get back with their ex`.split('\n'),
+traps:`You will judge someone's cart, then need the same coupon
+You will say "I'm fine" and it will be heard in 3 states
+You will ghost a dentist and pay for it in molars
+You will correct a stranger's grammar and marry into the family
+Your perfect comeback will arrive 9 days late
+You will keep a grudge past its warranty
+You will unfollow someone, then sit next to them on a plane
+You will call a trend tacky and own it by August
+Your poker face will fail at a gender reveal
+You will buy white pants in spaghetti season
+You will say "no gifts" and mean gifts
+You will pretend not to know a celebrity who is just a guy`.split('\n')},
+{id:'sagittarius',name:'The Overbooked Centaur',
+as:`With Snacks
+on Three Group Trips
+With Zero Red Flags
+Who Said Yes
+at Every Party
+With a Neck Pillow
+in Boarding Group 9
+on the Guest List
+With 900 Best Friends
+on a One-Way Ticket
+in the Front Row
+With No Follow-Up`.split('\n'),
+quotes:`I said yes. What are we doing?
+I love this plan. I did not hear the plan.
+Everyone is my best friend. Who are you?
+I met them 4 minutes ago. I'm in the wedding.
+I don't see red flags. I see decorations.
+Free Saturday? Never met one.
+I brought snacks. It's a job interview.
+I waved first. I will always wave first.
+I'm double-booked and thrilled about it.
+My boundaries are more of a welcome mat.
+I packed one sock and a dream.
+I'm fine with anything! Please pick!
+You had me at "hey."
+I booked it at midnight. We leave at six.
+I'm not lost. I'm meeting people.
+I forgave you before you did it.`.split('\n'),
+powers:`Making friends in a line at the DMV
+Getting free dessert just by being excited
+Remembering every dog's name and no human's
+Turning an awkward elevator into a reunion
+Being invited to weddings of people you met once
+Cheering so loudly that strangers finish marathons
+Hyping up a friend's terrible haircut, convincingly
+Making a flight delay feel like summer camp
+Finding something nice to say about a casserole
+Getting a smile out of airport security
+Carrying 11 grocery bags in one trip, with joy
+Apologizing to furniture and meaning it`.split('\n'),
+traps:`You will help four people move in one weekend
+You will say "I'm down" before hearing "camping"
+You will be a bridesmaid for someone's coworker
+Your suitcase will see more countries than you do
+You will agree with both sides of the same divorce
+You will join a book club and never meet the book
+You will say yes to three dinners at 7 p.m.
+You will pet something that is not a dog
+You will tip the tablet at a self-serve yogurt shop
+You will buy candles from every kid on the block
+You will share your fries and mourn them privately
+You will hug someone who offered a handshake`.split('\n')},
+{id:'capricorn',name:'The Overachieving Goat',
+as:`on Espresso
+With a Spreadsheet
+at 4 A.M.
+on the Corporate Ladder
+With a Personal Brand
+in a Standing Meeting
+With a Morning Routine
+Optimized for Nothing
+on a Cold Plunge
+With Three Calendars
+on LinkedIn
+Now With Protein`.split('\n'),
+quotes:`I don't have feelings. I have metrics.
+I meditated in 40 seconds. New record.
+Weekends are just Mondays with worse Wi-Fi.
+I scheduled spontaneity for Thursday.
+I tracked my sleep instead of sleeping.
+My smoothie has a quarterly goal.
+I listened to that book at 3x. It was a love story, I think.
+Let's take this offline. I have never been offline.
+I cried once. It didn't scale.
+I'm the greatest of all time zones. I work in six.
+My rest day has an agenda.
+I networked at a funeral. Great turnout.
+I woke up at 4 a.m. to tell people about it.
+Love is just a recurring meeting.
+I have 11 habits and no friends before noon.
+I closed my rings. And several doors.`.split('\n'),
+powers:`Finishing Friday's work by Tuesday, then inventing more
+Answering emails before they are sent
+Turning a hobby into an LLC by lunch
+Folding a fitted sheet like it owes you money
+Hitting 10,000 steps inside a Costco
+Making a color-coded plan for other people's vacation
+Knowing your resting heart rate at a wedding
+Getting through TSA in under 4 minutes, emotionally too
+Explaining a spreadsheet until people clap to leave
+Meal prepping like winter is personal
+Remembering everyone's birthday, with a reminder and a KPI
+Fixing the printer. Nobody knows how`.split('\n'),
+traps:`You will rate a date out of 10 to their face
+Your smartwatch will ask if you are okay. You won't be
+You will burn out while making a slide about burnout
+You will correct the yoga teacher
+You will turn game night into a tournament with forms
+Your side hustle will get a side hustle
+You will reply "noted" to "I love you"
+You will bring a laptop to the beach and get sand in Q3
+You will buy a $400 bottle that reminds you to drink water
+You will optimize your morning until it starts at night
+You will pitch your app at a baby shower
+You will unlock a new productivity app instead of a front door`.split('\n')},
+{id:'aquarius',name:'The Tinfoil Theorist',
+as:`Off the Grid
+on a Weird Podcast
+With a Theory
+in Two Different Socks
+Ahead of the Update
+From Another Timeline
+With a Red String Board
+Behind a Firewall
+on a Group Hug Ban
+Beta Testing Reality`.split('\n'),
+quotes:`I'm not weird. I'm early.
+I have a theory. Sit down. No, not there.
+I don't follow trends. They follow me, and I have proof.
+I love humanity. It's people I can't do.
+Birds have been quiet lately. Too quiet.
+I need alone time. Everyone come watch.
+I read the terms. All of them. We should talk.
+I forgot your birthday but I remember your barcode.
+I'm not detached. I'm watching from the balcony.
+My phone listens, so I tell it jokes.
+I invented that. In a dream. In 2009.`.split('\n'),
+powers:`Predicting trends 4 years before anyone cares
+Fixing things by unplugging them with confidence
+Explaining the moon to a dinner table
+Making a weird outfit look like a uniform
+Staying calm when the Wi-Fi dies
+Finding the exit in any IKEA
+Naming a stranger's houseplant correctly
+Getting a whole room to question pigeons`.split('\n'),
+traps:`You will explain the simulation to a tow truck driver
+You will leave a party without leaving the chair
+You will cut off the internet and miss your own birthday
+You will join a commune with a strict dishwasher policy
+Your theory will be right. Nobody will be awake
+You will name the robot vacuum and grieve it
+You will build a website for one joke
+You will wear the foil hat to the airport`.split('\n')},
+{id:'pisces',name:'The Daydreaming Fish',
+as:`in Another Dimension
+With Headphones In
+Under the Sea of Laundry
+Mid-Daydream
+in Pajamas at Noon
+With a Soft Launch
+Lost on Cloud Nine
+Talking to the Moon
+With 30-Second Memory
+Swimming in Feelings`.split('\n'),
+quotes:`Sorry, I was in a different movie.
+I heard music. It was the microwave.
+I didn't ghost you. I drifted.
+I cried at a sunset. It was a billboard.
+I had a dream about you. You owe me $20.
+I'm listening. What were we? Who are you?
+I'm in my own world. The rent is great.
+I fell in love on the subway. Four times.
+I wrote a song about it. It's mostly humming.
+Reality called. I sent it to voicemail.
+I came into this room for a reason. Beautiful room.`.split('\n'),
+powers:`Falling in love with a stranger's laugh
+Crying at commercials in two languages
+Knowing someone is sad from their emoji spacing
+Finding a playlist for any kind of rain
+Napping so well that people take photos
+Making a sad diner feel like cinema
+Forgetting an argument while you're still in it
+Turning a bus ride into a music video`.split('\n'),
+traps:`You will miss your stop, then the whole city
+You will put the phone in the fridge and call it
+You will text your dream to your landlord
+You will plan a whole wedding with a barista's eyes
+You will bring a guitar. Nobody asked for a guitar
+You will agree to something while daydreaming. It is a mortgage
+You will water a plastic plant until March
+You will reply to a text only in your head`.split('\n')}];
+/* the most dangerous day: any date can get any of these, so nothing here depends on a season or a weekday */
+const DANGER=`Do not text your ex after 11 p.m. Or before.
+Stay out of Target. You need one thing. You will leave with a canoe.
+Sephora will ask if you need help. You do, but not theirs.
+Do not open the group chat. They found the photo.
+Do not reply all. Your thumb will want to.
+Put the scissors down. You are not a hairdresser.
+Avoid Costco. You cannot store 48 muffins.
+Do not check who viewed your story.
+Your card will decline in front of someone hot.
+Do not say "we should hang out." They will.
+Stay off Zillow. You cannot afford that porch.
+Do not Google the symptom.
+Someone will say "quick question." Run.
+Do not trust the gas station egg salad.
+Your phone will call your boss from your pocket. Mid-song.
+Do not sign up for the 5K. You are in jeans.
+Keep your camera off. Trust us on this one.
+Do not tell your mom "nothing's new."
+IKEA will test your relationship in the lighting section.
+Do not like a photo from 2019.
+Your Uber driver will know your whole story by exit 14.
+Do not open the DoorDash app "just to look."
+You will wave back at someone who wasn't waving.
+Do not say "you too" to the waiter. You will anyway.
+Stay out of Trader Joe's when you're hungry and sad.
+A stranger's baby will stare into your soul. It knows.
+Do not let anyone at a mall kiosk touch your hand.
+Do not start a sentence with "no offense."
+The self-checkout will need assistance. So will you.
+Do not book anything with "nonrefundable" in the title.
+You will be added to a baby shower planning thread.
+Do not join the pyramid scheme. She was not your friend in school either.
+Check the mute button. Check it again.
+Do not bring up your screenplay.
+Your Airbnb host will be home.
+Do not ask when she's due.
+Leave the karaoke mic alone. It is not your song.
+Do not accept a "small favor" involving a couch.
+Your air fryer will choose violence.
+Do not tell the barber "surprise me."
+Someone will airdrop you something. Decline.
+Avoid anyone holding a clipboard.
+Do not send the paragraph. Send nothing. Go to bed.
+HR will use the word "journey."
+Do not try the parallel spot. There is an audience.
+Your ex's mom will comment on your post.
+Do not say "I could eat" to your grandmother.
+Do not buy the crypto your cousin mentioned.
+You will meet your neighbor in the elevator. In that robe.
+Stay away from open mic nights. Both sides of the mic.
+Do not read the comments. One of them is your uncle.
+Your autocorrect will confess your love to a plumber.
+Do not "just pop into" HomeGoods.
+A magician will pick you.
+Do not lean on that. It is not a wall.
+Do not unsubscribe. It only makes them stronger.
+Your Bluetooth will connect to the whole office.
+Do not ask the salesperson "is it cheaper online?"
+You will get stuck behind a man paying in coins.
+Do not promise anyone a ride to the airport.
+Do not cut your own bangs. YouTube lied to you.
+You will be asked for one fun fact. You will have none.
+Do not open a wine that needs a corkscrew you don't own.
+Skip the free trial. It is a 12-year commitment.
+Do not post the beach photo. Zoom in first.
+A raccoon will look at you like it knows your credit score.
+Do not hit "send to all contacts."
+Do not make eye contact with the timeshare people.
+Your smart speaker will repeat that. Out loud. At dinner.
+Do not test if the plate is hot. The plate is hot.
+Do not wear the white shirt near the ribs.
+Someone will ask "do you remember me?" You will say yes.
+Do not touch the thermostat. Dad can feel it from Ohio.`.split('\n');
+/* ---------- the long forecast. Topics: "stars out of 5|text", two versions each ---------- */
+const FULL={
+aries:{year:`Saturn sits in your sign all year, which is like having a hall monitor live in your car. Mars, your planet, goes backward from January 10 to April 1, so the year starts slow and you take it personally. From April on you are faster than your own good judgment.`,
+love:[`4|Someone likes you because you text back in nine seconds. Try not to propose in ten.`,`2|You will win every argument and sleep on a very supportive couch. Ask one question before you answer it.`],
+work:[`5|You volunteer first, finish first, and read the instructions third. Somehow it gets you promoted.`,`3|Your boss calls you "a lot of energy." It goes in your review twice, in two different tones.`],
+money:[`2|You will buy a kayak in one click. You live four hours from water.`,`4|You ask for a raise at full volume and get it, mostly so the meeting can end.`],
+body:[`4|You stretch for the first time since 2019 and tell everyone about your hips.`,`3|You join a gym to beat one specific man. He does not know you exist. Great cardio.`],
+best:['sagittarius',`You both say "let's just go" and nobody asks where.`],worst:['cancer',`You say "I'm fine" and mean it. They say "I'm fine" and it's a 90-minute event.`]},
+taurus:{year:`Uranus finally leaves you alone after seven years of surprise furniture moving. 2027 wants you to rest, and you have been training for this. The only thing in your way is an alarm clock and a cousin who says "road trip."`,
+love:[`5|Your person brings snacks without being asked. Lock the door. Keep them.`,`3|A date suggests a sunrise hike. This is how you learn you are allowed to leave.`],
+work:[`3|You do four hours of work in four hours and eight hours of sitting. Nobody can prove a thing.`,`4|Everyone panics in March. You eat a sandwich. By April you are in charge.`],
+money:[`4|You save a lot by not going anywhere. You spend it on a blanket with a name.`,`3|Your food delivery app sends you a birthday card. It knows too much.`],
+body:[`5|You sleep nine hours and become unbearable about it at brunch.`,`2|Your step counter asks if you are okay. Walk to the good bakery. That counts.`],
+best:['virgo',`They make the plan. You make the couch. Nobody has to talk.`],worst:['aquarius',`They want to sell everything and live in a van. You just bought the good pillows.`]},
+gemini:{year:`Uranus spends the whole year in your sign, so expect new hair, new opinions and a new email address. You will have nine big ideas by February and tell eleven people. Two of the ideas are good. Nobody knows which two.`,
+love:[`4|You fall for someone who can finish your sentences. Finally, some help.`,`2|You are texting three people the same joke. In June all three are at the same party.`],
+work:[`4|You know everything that happens at work before it happens. Somebody starts calling that leadership.`,`3|You have 90 tabs open and one of them is your job. Find it by Friday.`],
+money:[`3|You cancel six subscriptions and start seven. The seventh one tracks subscriptions.`,`4|A side hustle you started as a joke pays for a real vacation.`],
+body:[`3|You start meditating and narrate it out loud the entire time.`,`2|You sleep like a phone at 4%. Put the other phone down too.`],
+best:['libra',`They can't decide and you have already decided twice. It's a system.`],worst:['scorpio',`You share everything. They share nothing. They now have everything.`]},
+cancer:{year:`The July 18 eclipse is right across the sky from you, so clear your calendar and buy the soft tissues. Before that, the year is mostly you hosting people and being hurt by how they load your dishwasher. By fall you have boundaries. You cry while setting them, but they hold.`,
+love:[`5|Someone remembers a tiny thing you said in March. You are done for. Pick a venue.`,`3|You will reread one "ok" for two days. It meant ok.`],
+work:[`3|You are the office parent now. They come to you with printer problems and divorces.`,`4|You finally say no to a meeting. Three coworkers clap. One cries. It's you.`],
+money:[`4|You find $60 in a winter coat and treat it like a pension.`,`2|You keep buying gifts for people you are mad at. Your bank would like a word.`],
+body:[`3|Soup fixes more than it should this year. Do not ask how. Keep making soup.`,`4|You take one real day off. Nobody dies. Write that down somewhere.`],
+best:['pisces',`You both tear up at the same commercial. No one has to explain.`],worst:['aries',`They forgot the fight by lunch. You have the transcript.`]},
+leo:{year:`Jupiter, the lucky one, stays in your sign until July 26, so the first half of the year is basically your press tour. Then there's a total solar eclipse in Leo on August 2. The sun itself leaves the room so people can look at you.`,
+love:[`5|Someone takes good photos of you without being told the angle. This is the one.`,`3|You want a grand gesture. You get a charged phone and a full gas tank. Learn to clap for that.`],
+work:[`5|You get the credit you deserve, plus about 15% of somebody else's. Share it back.`,`3|You will present one slide for forty minutes. People will remember the jacket.`],
+money:[`3|You pick up a check to be seen picking up a check. Worth it. Once.`,`2|The outfit was an investment. So were the other eleven.`],
+body:[`4|You start running because of the outfit and continue because of the applause.`,`3|You rest like a celebrity: sunglasses, silence, and one person fanning.`],
+best:['aries',`They start the chaos. You take the bow. Perfect division of labor.`],worst:['capricorn',`You said "look at me." They said "after this spreadsheet."`]},
+virgo:{year:`Mars walks backward through your sign at the start of the year, moving things you had already put away. Hold on until July 26, when Jupiter arrives for a full year and the universe starts using your label maker. You were right about everything. Try to act surprised.`,
+love:[`4|Someone loads the dishwasher correctly on the first try. You need to sit down.`,`2|You sent them notes on their apology. They were good notes. Do not send the second draft.`],
+work:[`5|You fix a process nobody knew was broken. Now it's your job forever.`,`4|You catch a typo that saves the company. You will bring it up until 2031.`],
+money:[`5|Your budget has a budget. Somewhere a banker is smiling and doesn't know why.`,`3|You spend $140 on containers to organize the containers.`],
+body:[`3|You have tracked your sleep so closely that it's keeping you up.`,`4|You drink enough water to comment on everyone else's. Please just drink it.`],
+best:['taurus',`They stay where you put them.`],worst:['sagittarius',`They packed for the trip at the airport. From the gift shop.`]},
+libra:{year:`Saturn is across the sky from you all year with its arms crossed, waiting for an answer. 2027 is about choosing: the job, the person, the appetizer. You'll make one huge decision in October and then ask nine people if it was the right one.`,
+love:[`4|Two people like you. You will make a list. The list will be tied.`,`3|You say "whatever you want" and then look sad about tacos. Just say pasta.`],
+work:[`3|You make peace between two departments and both of them now think you're on their side.`,`4|Your taste gets noticed. You are put in charge of the new couch. It takes four months.`],
+money:[`2|You could not choose between two coats. You have two coats.`,`4|You return eleven things in one afternoon and feel like a hedge fund.`],
+body:[`4|You find the one workout class with good lighting. Attendance is perfect.`,`3|You balance a salad with a cake. That is literally your sign.`],
+best:['gemini',`They talk enough for four people, so you never have to pick a side.`],worst:['virgo',`You asked "which one looks better?" They brought a scoring sheet.`]},
+scorpio:{year:`Mercury starts going backward in your sign on October 7, which means old names will light up your phone. You won't answer. You will, however, read it from the lock screen, twice. The rest of the year you simply know things, and people find it upsetting.`,
+love:[`4|You let one person see the real you. They bring snacks. Revenge is postponed.`,`2|You solved a relationship mystery that turned out to be a dentist appointment.`],
+work:[`5|You say one sentence per meeting and it ends the meeting. HR has questions. Nobody asks them.`,`3|A coworker takes your idea. You smile. They give it back.`],
+money:[`4|You cancel a free trial on day six. Nobody has ever beaten the system like this.`,`3|You say you don't care about money. You also know everyone's rent.`],
+body:[`3|You relax your jaw for the first time since middle school. New face. Who is that?`,`4|You try yoga for the silence and stay for the staring.`],
+best:['pisces',`They tell you their dreams. You were already in them.`],worst:['leo',`They want the whole room to look. You were already looking.`]},
+sagittarius:{year:`Uranus across the sky keeps offering you plans, and you keep saying yes before the end of the sentence. You'll see more airports than family this year. In September you come home, sit on your own bed and ask who lives here.`,
+love:[`3|You fall in love in an airport lounge. Exchange numbers before the boarding group.`,`4|Someone finally says "I'll come with you" and has already packed. Check if they're real.`],
+work:[`3|Your out-of-office message has more personality than your whole department.`,`4|You talk your way into a project you know nothing about. By week two you are the expert.`],
+money:[`1|The flight was $49. The bag was $80. You call this saving.`,`3|You find a great deal on a tent. That is now your savings account.`],
+body:[`4|You walk 22,000 steps because you got lost with confidence.`,`3|Your back would like to discuss the red-eye. Your back has a list.`],
+best:['aries',`Two people, zero maps, one very good story.`],worst:['taurus',`You said "spontaneous." They heard "threat."`]},
+capricorn:{year:`The July 18 lunar eclipse lands in your sign, and it's about the one thing you never schedule: a day off. You spend January finishing your goals for January 2028. By summer someone hides your laptop out of love.`,
+love:[`3|You sent a calendar invite for date night. They accepted. Honestly, that's the dream.`,`4|Someone makes you laugh during work hours. You log it as a meeting.`],
+work:[`5|You get the title, the office and the plant. The plant reports to you.`,`4|You are the first one in and the last one out. The security guard came to your birthday.`],
+money:[`5|You have a savings account for your savings account. It's doing great. Say hi to it.`,`4|You will explain compound interest at a wedding. During the vows.`],
+body:[`2|You call standing up "cardio." Your watch has contacted your family.`,`3|You take a nap by accident and wake up with a better personality. Repeat weekly.`],
+best:['virgo',`Your first date has an agenda. You both finish early.`],worst:['libra',`You need an answer by five. They need to sit with it until spring.`]},
+aquarius:{year:`The February 6 solar eclipse opens the year in your sign, and you'll say you felt it in your router. Pluto is still visiting, so you keep becoming a slightly stranger person, and it's working. In August one of your weird theories turns out to be correct. Be gracious. Or don't.`,
+love:[`3|You told them love is a chemical event. Then they wore that sweater.`,`4|You meet someone in a comment section. They brought sources.`],
+work:[`4|You automate half your job and spend the free time explaining how.`,`3|Your idea is ten years early. Say it again slower, and with a chart.`],
+money:[`3|You don't trust banks, so your money is in a place. You have forgotten the place.`,`2|You back a smart toaster online. It ships in 2031.`],
+body:[`3|You sleep with seven devices in the room and wonder who's buzzing. It's you.`,`4|You invent your own diet. It's lunch. You invented lunch.`],
+best:['gemini',`You bring the theory. They bring it to 400 people by dinner.`],worst:['taurus',`You said "what if chairs are a scam." They were sitting.`]},
+pisces:{year:`Saturn and Neptune both moved out of your sign, and the silence is wonderful. Mercury starts going backward in Pisces on February 9, so you'll lose your keys, your train of thought and one shoe. You find all three in the fridge by spring.`,
+love:[`5|You meet someone who listens to the whole dream. Even the part with the escalator.`,`3|You have planned a wedding with a person from the bus. Say hello first.`],
+work:[`3|You stare out the window for an hour and return with the best idea of the quarter.`,`4|A creative thing you did for free gets noticed. Charge for the second one.`],
+money:[`2|You tipped 40% because the waiter looked like he had a story.`,`3|You forget about $200 in an old account. Future you will weep with joy.`],
+body:[`4|You take a bath so long that it counts as a move.`,`3|You cry, you nap, you feel amazing. Doctors call it Tuesday.`],
+best:['cancer',`They bring a blanket. You bring a playlist called "rain, but hopeful."`],worst:['gemini',`You were telling them about your dream. They had posted it.`]}};
+/* the same twelve months for everybody, seven lines each */
+const YEAR=`Your resolution lasts until the 9th. That's a personal record. Frame it.
+You buy a planner and write "buy planner" in it, then cross it off.
+Everyone at the gym is new, including you. Nobody knows how the rope works.
+You write 2026 on things until the 26th. So does your bank.
+Dry January ends on the 11th, with a speech.
+You declare a fresh start and then sit very still for three weeks.
+You clean one drawer and talk about it like a divorce.
+Valentine's dinner costs $140 and comes with a violin you did not order.
+The shortest month somehow contains four birthdays and a work retreat.
+You watch the big game for the dip. The dip wins.
+An ex texts "hey stranger." Stay a stranger.
+You buy half-price chocolate on the 15th. Best decision of the quarter.
+You get very into one hobby for eleven days.
+A candle you bought for the mood sets off the smoke alarm. Great mood.
+The clocks change and you lose an hour. You talk about it for forty.
+Your bracket dies on day one to a school you thought was a law firm.
+You wear shorts on the first warm day. It is not a warm day.
+You start spring cleaning and find a you from 2014. Same jeans.
+You say "I'm Irish" on the 17th with no supporting documents.
+A coworker brings back a tan and 300 photos. You will see all of them.
+You plant basil. Say goodbye now, while it can hear you.
+You finish your taxes at 11:58 p.m. and expect a parade.
+Someone pranks you on the 1st and you carry it until the 30th.
+It rains on the one day you washed the car. You apologize to the farmers.
+You get a refund and spend it, in your head, nine different ways.
+Allergies arrive. You look like you've been crying at work, which helps.
+You say "we should do a picnic." You are now in charge of a picnic.
+You try an outdoor desk. A bee takes the meeting.
+Three weddings, one outfit, zero regrets. Avoid being in the group photos.
+You call your mom on the right day. She asks why you sound weird.
+Memorial Day grill duty falls to you. You have watched one video.
+A graduation speech makes you quit something. It was a podcast.
+You buy a bike. The bike now lives in your hallway and judges you.
+You say "summer body" and then order for the table.
+You meet a dog so good that you cancel your plans to follow it.
+Your neighbor gets a pool. You get a neighborly personality.
+You miss three emails and one exit. Blame the planet.
+You take a "quick" beach trip. There is sand in your car until 2029.
+Someone hands you a baby at a barbecue and leaves for a while.
+You discover your sunscreen has a date on it, and that date has passed.
+Longest day of the year, and you spend it looking for parking.
+A kid at the lake calls you "sir or ma'am." You lie down.
+You are put in charge of fireworks. The word "allegedly" enters your life.
+Your air conditioner quits on the hottest day. You move in with a grocery store.
+You say "we're just having a few people over." Thirty-one arrive.
+Your tan line is in the shape of a decision.
+You go camping and learn that the ground is the ground.
+A seagull takes your sandwich and keeps eye contact the whole time.
+You try cold soup. You do not finish the cold soup.
+You start every sentence with "before summer ends." Summer ends.
+Your vacation rental has "character." The character is a wasp.
+You buy school supplies. You do not have a child. Great pens, though.
+You return from vacation and need a vacation from the airport.
+It is too hot to argue, so you save up a few for fall.
+You meet someone at a wedding and never learn which side they were on.
+A road trip playlist ends a friendship, then saves it.
+You become a fall person on the 1st. It is 91 degrees. You wear the boots.
+Everyone is "circling back." You hide in a pumpkin.
+Your fantasy team has a great name and no other qualities.
+You sign up for a class. The class has homework. Nobody warned you.
+You light a candle called Library and read eleven text messages.
+You reorganize your whole life on a Sunday. By Tuesday it's back.
+A stranger compliments your jacket. You will now be buried in it.
+Your costume needs explaining. You explain it for five hours.
+You eat the trick-or-treat candy on the 12th and buy more on the 13th. Again.
+You pay $28 to pick your own apples. The store had been doing it for you.
+An old message sends itself. You consider moving to Portugal.
+A haunted house employee asks if you are okay.
+You carve a pumpkin. It looks like your landlord.
+You say "sweater weather" and nobody can stop you.
+You host Thanksgiving. The turkey is frozen until Saturday.
+An uncle begins a sentence with "I'm just saying." Go check on the pie.
+You get an hour of sleep back and spend it on your phone.
+You stand in line for a TV and come home with four towels.
+You are seated at the kids' table. Best conversation of the year.
+Somebody asks what's new. You panic and say "gravy."
+You start holiday shopping early and buy six things for yourself.
+Secret Santa gives you a mug. You are now a person with nineteen mugs.
+Your package was "left in a secure location." So secure.
+You dance at the office party. There is footage. It's honestly good.
+You mail cards this year. Two come back. One has notes.
+You make a list of everything you did in 2027. It starts with "survived February."
+You eat cookies meant for Santa, a neighbor, and a school.
+You wrap one gift beautifully and the other fourteen in the bag they came in.`.split('\n');
+const BEST=`Everything lands. You find the good parking spot, twice, and somebody saw it.
+Three good things happen in one week. You check for cameras.
+Somebody finally says "you were right." Get it in writing.
+Your hair does the thing for 22 days straight. Book every photo now.
+An old favor comes back to you, with interest and a casserole.
+You say yes to one strange invitation and it becomes your best story of 2027.
+The line you pick moves faster. All of them. For a whole month.
+You get good news in a boring envelope. Open your mail.
+Plans get canceled exactly when you wanted them to. Universe: thank you.
+People laugh at your joke, and then repeat it, and say your name.
+You finish something you started in 2023. You need to lie down from pride.`.split('\n');
+const SKY={1:'Mercury retrograde from Feb 9',5:'Mercury retrograde from Jun 10',7:'Total solar eclipse Aug 2',9:'Mercury retrograde Oct 7 to 28'};
+const LUCK={
+'Lucky number':['4, but only out loud','7. Everyone has 7. Act natural','11:11, a.m. only','23, in parking lots','0.5','38, and not a penny more','2, like a normal person','404','16, in any elevator','9 and a half','1,000, in theory'],
+'Lucky color':['Hotel towel white','Gas station blue','The green from that one couch','Burnt toast','Highlighter yellow','Airport carpet','Lipstick you can’t return','Traffic cone orange','Expensive beige','Swimming pool at night','Mustard, on purpose','Receipt white','Cherry red, slightly chipped'],
+'Lucky snack':['Somebody else’s fries','Cold pizza, standing up','The free bread','One olive','Cheese, unsupervised','Gas station peanuts','Cake from a stranger’s birthday','The broken chips at the bottom','A burrito you can’t finish but will','Cereal for dinner','Samples. All of them'],
+'Lucky excuse':['“My phone was in the other room.”','“I thought that was next Tuesday.”','“It went to spam.”','“I’m on a train.”','“I have a thing.”','“My dog looked at me funny.”','“I’m about to go into a tunnel.”','“I was being polite.”','“Mercury.”','“I already ate.”','“The app logged me out.”','“I’m not from here.”','“My horoscope said no.”']};
+
+/* ---------- a birthday always gets the same year ---------- */
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'],DAYS=[31,29,31,30,31,30,31,31,30,31,30,31],WEEK=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const COLOR={"aquarius":"#8fa0f3","aries":"#f59950","cancer":"#f7cf55","pisces":"#bde5dc","taurus":"#93c47a","scorpio":"#ef8c74","sagittarius":"#6bd1cb","capricorn":"#e2cba8","leo":"#f1aac5","libra":"#cabcf0","virgo":"#8ccbf0","gemini":"#c6ea4a"},N=CAST.length;
+/* how wide each figure is in its picture: z makes the wide ones a little smaller, x puts them in the middle */
+const FIT={aries:[.95,-3],cancer:[.92,0],leo:[.96,0],libra:[.86,0],virgo:[1,4],aquarius:[1,2],sagittarius:[1,-2],capricorn:[1,-1]},fit=id=>FIT[id]||[1,0];
+/* six panels, two signs take turns in each */
+const DUO=[['leo','gemini'],['taurus','scorpio'],['aries','sagittarius'],['virgo','capricorn'],['cancer','aquarius'],['libra','pisces']];
+const ZOD=[[20,'Capricorn','Aquarius'],[19,'Aquarius','Pisces'],[21,'Pisces','Aries'],[20,'Aries','Taurus'],[21,'Taurus','Gemini'],[21,'Gemini','Cancer'],[23,'Cancer','Leo'],[23,'Leo','Virgo'],[23,'Virgo','Libra'],[23,'Libra','Scorpio'],[22,'Scorpio','Sagittarius'],[22,'Sagittarius','Capricorn']];
+const hash=(a,b)=>{let t=Math.imul(a*374761393+b*668265263+2027,1274126177);t^=t>>>13;t=Math.imul(t,1103515245);return((t^t>>>16)>>>0)/4294967296};
+const signOf=(m,day)=>ZOD[m][day<ZOD[m][0]?1:2],castOf=d=>{let m=0;while(d>=DAYS[m])d-=DAYS[m++];const s=signOf(m,d+1).toLowerCase();return CAST.findIndex(c=>c.id===s)},rank=(()=>{const n=Array(N).fill(0);return Array.from({length:366},(_,d)=>n[castOf(d)]++)})();
+function year(m,day){const d=DAYS.slice(0,m).reduce((a,b)=>a+b,0)+day-1,k=castOf(d),c=CAST[k],r=rank[d],pick=(a,s,t)=>a[(r*s+Math.floor(r/a.length)*t)%a.length],w=new Date(Date.UTC(2027,0,1+Math.floor(hash(d,5)*365)));
+ return{m,day,k,c,who:`${MONTHS[m]} ${day}`,sign:signOf(m,day),as:pick(c.as,1,0),quote:pick(c.quotes,3,5),power:pick(c.powers,5,1),trap:pick(c.traps,7,3),warn:DANGER[(d*29+7)%DANGER.length],
+  dm:w.getUTCMonth(),dd:w.getUTCDate(),dw:WEEK[w.getUTCDay()],date:`${MONTHS[w.getUTCMonth()]} ${w.getUTCDate()}`}}
+
+/* the long forecast of the same birthday */
+function full(y){const d=DAYS.slice(0,y.m).reduce((a,b)=>a+b,0)+y.day-1,r=rank[d],f=FULL[y.c.id],two=(a,bit)=>{const[n,t]=a[r>>bit&1].split('|');return{n:+n,t}},best=(y.dm+1+Math.floor(hash(d,11)*11))%12;
+ return{sky:f.year,topics:[['Love',two(f.love,0)],['Work',two(f.work,1)],['Money',two(f.money,2)],['Health',two(f.body,3)]],
+  months:MONTHS.map((m,i)=>i===y.dm?{tag:`Most dangerous day: ${m.slice(0,3)} ${y.dd}`,k:'no',t:y.warn}:i===best?{tag:'Your best month',k:'yes',t:BEST[(d*5+3)%BEST.length]}:{tag:SKY[i]||'',k:'',t:YEAR[i*7+Math.floor(hash(d,20+i)*7)]}),
+  match:[['Best match',...f.best],['Keep your distance',...f.worst]],luck:Object.entries(LUCK).map(([k,a],i)=>[k,a[Math.floor(hash(d,40+i)*a.length)]])}}
+function fillFull(y){const f=full(y),h=(t,...k)=>{const e=document.createElement(t);e.append(...k);return e},c=(e,n)=>{e.className=n;return e};
+ $('mh').textContent=`${y.sign} in 2027`;$('sky').textContent=f.sky;
+ $('topics').replaceChildren(...f.topics.map(([n,o])=>{const dots=c(h('span',...[1,2,3,4,5].map(i=>c(h('i'),i<=o.n?'on':''))),'dots');dots.setAttribute('role','img');dots.setAttribute('aria-label',`${o.n} out of 5`);return c(h('div',h('div',h('h3',n),dots),h('p',o.t)),'tp')}));
+ $('months').replaceChildren(...f.months.map((m,i)=>{const b=h('b',MONTHS[i].slice(0,3));return h('li',b,h('div',...(m.tag?[c(h('span',m.tag),'tag '+m.k)]:[]),h('p',m.t)))}));
+ $('match').replaceChildren(...f.match.map(([t,id,why])=>{const im=new Image(864,1152);im.src=src(id);im.alt='';const e=c(h('div',im,h('div',h('h3',t),h('b',id[0].toUpperCase()+id.slice(1)),h('p',why))),'mt');e.style.setProperty('--p',COLOR[id]);return e}));
+ $('luck').replaceChildren(...f.luck.map(([k,v])=>h('div',h('dt',k),h('dd',v))));$('more').hidden=false}
+/* ---------- the page ---------- */
+let cur=null,busy=false;const app=$('app'),wait=ms=>new Promise(r=>setTimeout(r,ms)),src=id=>`img/${id}.webp`;
+const face=id=>`<span class="face" style="--p:${COLOR[id]};--z:${fit(id)[0]};--x:${fit(id)[1]}%"><img src="${src(id)}" alt="" width="864" height="1152"></span>`;
+$('stage').innerHTML=DUO.map(d=>`<button class="panel" type="button" aria-label="Another sign">${d.map(face).join('')}</button>`).join('');
+const panels=[...$('stage').children],up=DUO.map(()=>0),top=i=>panels[i].children[up[i]].firstChild;
+/* the other sign slides over the one on show */
+let z=1;const turn=(i,to=1-up[i],ms=460)=>{if(to===up[i])return;up[i]=to;const f=panels[i].children[to];f.style.zIndex=++z;if(!calm)f.animate([{transform:'translateY(100%)'},{transform:'none'}],{duration:ms,easing:'cubic-bezier(.6,0,.2,1)'});if(ms>300)setTimeout(()=>hop(top(i)),ms-120)};
+const hop=el=>{if(!calm)el.animate([{transform:'none'},{transform:'scale(1.05,.93)',offset:.2},{transform:'translateY(-7%) scale(.97,1.05) rotate(2deg)',offset:.5},{transform:'scale(1.04,.95)',offset:.8},{transform:'none'}],{duration:560,easing:'ease-out'})};
+panels.forEach((p,i)=>p.onclick=()=>{if(!busy)turn(i)});
+/* while nobody touches anything, the signs change one by one */
+if(!calm){let step=0;const ORDER=[3,0,4,2,5,1];setInterval(()=>{if(cur||busy||document.hidden||document.querySelector('dialog[open]'))return;turn(ORDER[step++%6])},1500)}
+function fill(y){const o=$('out');app.style.setProperty('--c',COLOR[y.c.id]);$('hero').src=src(y.c.id);$('hero').style.cssText=`--z:${fit(y.c.id)[0]};--x:${fit(y.c.id)[1]}%`;$('hero').alt=y.c.name;$('sign').textContent=y.sign;$('as').textContent=y.as;$('quote').textContent=y.quote;$('who').lastChild.textContent=y.c.name;
+ const[a,b,c]=$('leaf').children;a.textContent=MONTHS[y.dm].slice(0,3).toUpperCase();b.textContent=y.dd;c.textContent=y.dw;$('warn').textContent=y.warn;$('power').textContent=y.power;$('trap').textContent=y.trap;
+ fillFull(y);$('mo2').value=y.m;days($('mo2'),$('da2'));$('da2').value=y.day;document.querySelector('meta[name=theme-color]').content=COLOR[y.c.id];document.documentElement.style.background=COLOR[y.c.id]}
+const PARTS=['#name','#who','#quote','#card','#share','#keep'];// never a wrapper of something to tap: Chrome can leave it untouchable after a dialog
+function enter(delay=0){if(calm)return;PARTS.forEach((s,i)=>document.querySelector('#out '+s).animate([{opacity:0,transform:s==='#quote'?'scale(.5)':'translateY(26px)'},{opacity:1,transform:'none'}],{duration:420,delay:delay+i*110,easing:'cubic-bezier(.2,1.3,.4,1)',fill:'backwards'}));
+ $('leaf').animate([{transform:'rotate(-30deg) scale(1.7)',opacity:0},{transform:'none',opacity:1}],{duration:380,delay:delay+520,easing:'cubic-bezier(.3,1.5,.5,1)',fill:'backwards'})}
+/* the light jumps from one mascot to the next, stops, and the chosen one takes the whole screen */
+async function reveal(){const y=chosen();if(!y||busy)return;busy=true;const first=!cur;cur=y;shareText();
+ if(first&&!calm){scrollTo({top:0,behavior:'instant'});$('intro').classList.add('off');$('wait').hidden=false;$('stage').classList.add('pick');const at=DUO.findIndex(d=>d.includes(y.c.id)),n=12+at;
+  for(let i=0;i<=n;i++){if(i===n)turn(at,DUO[at].indexOf(y.c.id),180);else if(i>=6)turn(i%6,undefined,150);panels.forEach((p,k)=>p.classList.toggle('lit',k===i%6));await wait(i===n?620:80+Math.max(0,i-n+6)**2*9)}}
+ const at=DUO.findIndex(d=>d.includes(y.c.id));if(first)turn(at,DUO[at].indexOf(y.c.id),1);const from=panels[at].getBoundingClientRect(),img=top(at).getBoundingClientRect();
+ fill(y);$('out').hidden=false;app.classList.add('done');$('wait').hidden=true;if(first)scrollTo({top:0,behavior:'instant'});
+ try{await $('hero').decode()}catch{}
+ if(!calm){const o=$('out').getBoundingClientRect(),h=$('hero').getBoundingClientRect();
+  if(first){$('out').animate([{clipPath:`inset(${from.top}px ${Math.max(0,o.width-from.right)}px ${Math.max(0,o.height-from.bottom)}px ${from.left}px)`},{clipPath:'inset(0)'}],{duration:560,easing:'cubic-bezier(.7,0,.2,1)'});
+   $('hero').animate([{transform:`translate(${img.left+img.width/2-h.left-h.width/2}px,${img.top+img.height/2-h.top-h.height/2}px) scale(${img.width/h.width})`},{transform:'none'}],{duration:640,easing:'cubic-bezier(.6,0,.2,1)'}).onfinish=()=>hop($('hero'));enter(420)}
+  else{hop($('hero'));enter(0)}}
+ $('stage').classList.remove('pick');$('intro').classList.remove('off');panels.forEach(p=>p.classList.remove('lit'));$('stage').hidden=$('intro').hidden=document.querySelector('.foot').hidden=true;busy=false;setTimeout(()=>make().catch(()=>ahead={}),900);
+ /* a date changed while the show was on */
+ const z=chosen();if(z&&(z.m!==cur.m||z.day!==cur.day))reveal()}
+const months=e=>e.innerHTML='<option value="" disabled selected>Month</option>'+MONTHS.map((m,i)=>`<option value="${i}">${m}</option>`).join('');
+function days(m,e){const d=e.value,n=m.value===''?31:DAYS[+m.value];e.innerHTML='<option value="" disabled selected>Day</option>'+Array.from({length:n},(_,i)=>`<option>${i+1}</option>`).join('');if(d&&+d<=n)e.value=d}
+months($('mo'));months($('mo2'));days($('mo'),$('da'));days($('mo2'),$('da2'));
+$('mo').onchange=()=>{days($('mo'),$('da'));$('hint').textContent=''};$('da').onchange=()=>$('hint').textContent='';
+/* on the result, a new date is shown at once */
+$('mo2').onchange=$('da2').onchange=()=>{days($('mo2'),$('da2'));$('mo').value=$('mo2').value;days($('mo'),$('da'));if($('da2').value==='')return;$('da').value=$('da2').value;reveal()};
+const chosen=()=>$('mo').value!==''&&$('da').value!==''?year(+$('mo').value,+$('da').value):null;
+$('f').onsubmit=e=>{e.preventDefault();const y=chosen();if(!y){$('hint').textContent='Pick your month and day first.';return $($('mo').value===''?'mo':'da').focus()}unlocked?reveal():openGate()};
+$('hero').parentElement.addEventListener('click',e=>{if(e.target===$('hero'))hop($('hero'))});
+
+/* ---------- the picture for the post ---------- */
+const B='Shrikhand,"Cooper Black",serif',U='"Bricolage Grotesque",Arial,sans-serif',INK='#1f1430',PAPER='#fffaf0';
+const load=()=>Promise.all([`400 90px ${B}`,`600 40px ${U}`,`800 40px ${U}`].map(f=>document.fonts.load(f))).catch(()=>{});
+async function picture(tall){const y=cur;await load();const W=tall?1080:1600,H=tall?1350:900,c=document.createElement('canvas'),g=c.getContext('2d');c.width=W;c.height=H;const im=new Image();im.src=src(y.c.id);await im.decode();
+ g.fillStyle=COLOR[y.c.id];g.fillRect(0,0,W,H);
+ const show=z=>`400 ${z}px ${B}`,txt=(z,w=700)=>`${w} ${z}px ${U}`;
+ const wrap=(s,f,max)=>{g.font=f;const out=[];let l='';for(const w of s.split(' ')){const n=l?l+' '+w:w;if(g.measureText(n).width>max&&l){out.push(l);l=w}else l=n}out.push(l);return out};
+ const say=(s,x,yy,f,z,max,al='left',color=INK,min=20)=>{do g.font=f(z);while(g.measureText(s).width>max&&(z-=2)>min);g.textAlign=al;g.fillStyle=color;g.fillText(s,x,yy)};
+ const bubble=(x,yy,w,z,side)=>{const f=txt(z,750),l=wrap(y.quote,f,w-56),h=l.length*z*1.2+44;g.fillStyle=PAPER;g.beginPath();g.roundRect(x,yy,w,h,28);g.fill();g.beginPath();g.moveTo(x+6,yy+26);g.lineTo(x-24,yy+48);g.lineTo(x+6,yy+68);g.fill();l.forEach((s,i)=>{g.font=f;g.textAlign='left';g.fillStyle=INK;g.fillText(s,x+28,yy+22+z*.92+i*z*1.2)});return yy+h};
+ const[zz,xx]=fit(y.c.id),hero=(x,yy,w)=>g.drawImage(im,x+w/2-w*zz*(.5-xx/100),yy+w*4/3*.875*(1-zz),w*zz,w*zz*4/3);
+ const page=(x,yy,z)=>{g.save();g.fillStyle='#fff';g.beginPath();g.roundRect(x,yy,z,z,z*.17);g.fill();g.save();g.clip();g.fillStyle='#c1121f';g.fillRect(x,yy,z,z*.25);g.restore();g.lineWidth=3;g.strokeStyle='#1f143026';g.stroke();g.restore();
+  say(MONTHS[y.dm].slice(0,3).toUpperCase(),x+z/2,yy+z*.195,z=>txt(z,800),z*.18,z,'center','#fff');say(String(y.dd),x+z/2,yy+z*.7,show,z*.47,z*.9,'center');say(y.dw,x+z/2,yy+z*.9,z=>txt(z,750),z*.145,z*.9,'center',INK,10)};
+ const icon=(x,yy,z,k)=>{g.fillStyle=k?INK:'#ffcf3f';g.beginPath();g.roundRect(x,yy,z,z,z*.17);g.fill();g.save();g.translate(x+z*.19,yy+z*.19);g.scale(z*.62/24,z*.62/24);g.fillStyle=k?'#ffcf3f':INK;g.fill(new Path2D(document.querySelector(k?'.trap path':'.bolt path').getAttribute('d')),'evenodd');g.restore()};
+ /* the same card as on the page */
+ const card=(x,yy,w,h,z,a,b)=>{g.fillStyle=PAPER;g.beginPath();g.roundRect(x,yy,w,h,30);g.fill();const R=(h-16)/3,tx=x+z+62;[['My most dangerous day',y.warn],['My superpower',y.power],['My trap',y.trap]].forEach(([t,s],i)=>{const top=yy+8+i*R,ty=top+(R-z)/2;if(i){g.fillStyle='#1f143017';g.fillRect(x+32,top-1,w-64,3)}i?icon(x+32,ty,z,i===2):page(x+32,ty,z);
+  const f=txt(b,700),l=wrap(s,f,w-z-94),H=a*1.15+l.length*b*1.16;let q=top+(R-H)/2+a*.85;say(t,tx,q,z=>txt(z,800),a,w-z-94,'left','#c1121f');q+=b*1.16;for(const k of l){g.font=f;g.fillStyle=INK;g.textAlign='left';g.fillText(k,tx,q);q+=b*1.16}})};
+ const foot='whatswaiting.cloud/horoscope  by @0xKlim_';
+ if(tall){hero(-46,190,590);say('My 2027 Unhinged Horoscope',W/2,68,z=>txt(z,800),38,960,'center');say(y.sign,W/2,214,show,166,1000,'center');say(y.as,W/2,296,show,78,1000,'center');
+  say('My main character:',570,424,z=>txt(z,600),34,460);say(y.c.name,570,470,z=>txt(z,800),40,460);bubble(566,500,474,44);card(40,890,1000,404,98,27,33);say(foot,W/2,1330,z=>txt(z,750),26,960,'center')}
+ else{hero(-10,-60,765);const x=770,w=780;say('My 2027 Unhinged Horoscope',x,62,z=>txt(z,800),32,w);say(y.sign,x-4,176,show,130,w);say(y.as,x,240,show,60,w);g.font=txt(30,600);const n='My main character: ',m=g.measureText(n).width;say(n,x,294,z=>txt(z,600),30,w);say(y.c.name,x+m,294,z=>txt(z,800),30,w-m);
+  const e=bubble(x,318,w,36);card(x,e+22,w,830-e-22,Math.min(92,(830-e-22)/3-24),25,30);say(foot,x,874,z=>txt(z,750),25,w)}
+ return new Promise(r=>c.toBlob(r,'image/png'))}
+const PASTE=touch?'hold the text field and tap Paste':/Mac/.test(navigator.platform)?'press Cmd+V':'press Ctrl+V';
+const byWidth=()=>innerWidth<=768?'tall':'wide';let shape=byWidth(),picked=false,drawing=0,pic=null,shareURL='';
+async function draw(){const me=++drawing,y=cur;pic=null;for(const b of document.querySelectorAll('.seg button'))b.setAttribute('aria-pressed',b.dataset.f===shape);
+ $('say').textContent='Drawing your picture...';$('cx').disabled=$('dl').disabled=true;$('ox').hidden=true;$('pic').removeAttribute('src');
+ try{const p=await picture(shape==='tall');if(me!==drawing)return;pic=p;if($('pic').u)URL.revokeObjectURL($('pic').u);$('pic').src=$('pic').u=URL.createObjectURL(p);$('pic').alt=`My 2027 horoscope: ${y.sign} ${y.as}`;$('say').textContent=`The text is filled in for you. When X opens, ${PASTE} to add the picture.`;$('cx').disabled=$('dl').disabled=false}
+ catch{if(me!==drawing)return;$('say').textContent='The picture didn’t work this time. You can still post the text.';$('ox').hidden=false}}
+for(const a of document.querySelectorAll('.jump'))a.onclick=e=>{e.preventDefault();$('more').scrollIntoView({behavior:calm?'instant':'smooth'})};
+$('share').onclick=$('share2').onclick=()=>{if(!picked)shape=byWidth();$('post').showModal();draw()};
+for(const b of document.querySelectorAll('.seg button'))b.onclick=()=>{picked=true;if(b.dataset.f!==shape){shape=b.dataset.f;draw()}};
+/* an iPhone cannot download from a page inside an app: it gets the share sheet with Save Image, or a picture to hold */
+const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1;
+async function save(blob=pic){if(ios){const f=new File([blob],'my-2027-horoscope.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]}))try{await navigator.share({files:[f]});return'ok'}catch(e){if(e.name==='AbortError')return'ok'}return'hold'}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-2027-horoscope.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return'ok'}
+const HOLD='Hold the picture, then tap Save to Photos.';
+$('dl').onclick=async()=>{if(await save()==='hold')$('say').textContent=HOLD};
+/* the picture is made ahead of time, so that the button works at once */
+let ahead={};const make=()=>{const k=cur.who+byWidth();if(ahead.k!==k)ahead={k,p:picture(byWidth()==='tall')};return ahead.p};
+$('keep').onclick=async()=>{const t=$('keep').lastChild;$('keep').disabled=true;try{const r=await save(await make());if(r==='hold'){shape=byWidth();$('post').showModal();await draw();$('say').textContent=HOLD}else if(!ios){t.textContent='Saved';setTimeout(()=>t.textContent='Download',1800)}}catch{ahead={};t.textContent='Try again'}$('keep').disabled=false};
+$('cx').onclick=async()=>{let ok=true;try{await navigator.clipboard.write([new ClipboardItem({'image/png':pic})])}catch{ok=false;await save()}
+ $('say').textContent=ok?`Picture copied. In X, ${PASTE}.`:ios?'Your browser blocked copying. Save the picture, then attach it in X.':'Your browser blocked copying, so the picture was downloaded. Attach it in X.';const w=open(shareURL,'_blank');if(w)w.opener=null;else $('ox').hidden=false};
+
+/* ---------- gate: a post link, then follow. A follow cannot be checked from a page: the result opens after AWAY ms spent off the site ---------- */
+const ACCOUNT='0xKlim_',AWAY=7000;
+let QUOTE='',POSTS=new Set(''.split(' '));
+async function loadPosts(){try{const r=await fetch('/data/horoscope.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json(),ok=v=>/^\d{15,19}$/.test(v);if(d.quote!==''&&!ok(d.quote)||!Array.isArray(d.posts))return;QUOTE=d.quote;POSTS=new Set([...d.posts,QUOTE].filter(ok));shareText()}catch{}}
+function shareText(){if(!cur)return;$('ox').href=shareURL='https://x.com/intent/post?text='+encodeURIComponent(`My 2027: ${cur.sign} ${cur.as}.\n\nMost dangerous day: ${cur.date}.\n${cur.warn}\n\nWhat did you get?`)+'&url='+encodeURIComponent(QUOTE?`https://x.com/${ACCOUNT}/status/${QUOTE}`:'https://whatswaiting.cloud/horoscope/')}
+const store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}},del:k=>{try{localStorage.removeItem(k)}catch{}}};
+// #reset forgets this visitor, for trying the whole path again
+if(location.hash==='#reset'){store.del('horoscope-open');store.del('horoscope-wait');try{history.replaceState(null,'',location.pathname+location.search)}catch{}}
+let unlocked=store.get('horoscope-open')==='1',armed=false,gone=0,spent=0,net=0;
+function readLink(s){const t=s.trim();if(!t)return{e:'Paste a link to the post first.'};
+ const m=t.match(/^(?:https?:\/\/)?(?:www\.|mobile\.|m\.)?(?:x|twitter)\.com(?:\/([^\s]*))?$/i);if(!m)return{e:/\s/.test(t)?'Paste only the link, without other text.':'That’s not an X link. It should start with https://x.com/'};
+ const p=(m[1]||'').split(/[?#]/)[0].split('/').filter(Boolean),k=p.findIndex(v=>/^status(es)?$/i.test(v)),who=p[0]||'';
+ if(k<0)return{e:'That’s not a post. Open the post, press Share, then Copy link.'};
+ const web=/^i$/i.test(who),id=p[k+1]||'';if(!(web?k===1||k===2&&p[1]==='web':k===1&&/^\w{1,15}$/.test(who)))return{e:'This link looks broken. Copy it from the post again.'};
+ if(!/^\d{15,19}$/.test(id))return{e:'The post number is incomplete. Copy the link again.'};
+ if(!web&&who.toLowerCase()!==ACCOUNT.toLowerCase())return{e:`This post is by @${who}. Paste the link of a post by @${ACCOUNT}.`};
+ if(!POSTS.has(id))return{e:`Wrong post. You need the one where @${ACCOUNT} shared this site.`};return{id}}
+const mark=(c,t)=>{$('s1').className=c;$('err').textContent=t;$('link').setAttribute('aria-invalid',c==='bad')},HINT='Open the post, tap Share, then Copy link.';
+$('paste').textContent=`Paste the link of the @${ACCOUNT} post on X that brought you here.`;$('find').href='https://x.com/'+ACCOUNT;$('link').placeholder=`https://x.com/${ACCOUNT}/status/...`;
+$('link').oninput=()=>{const v=$('link').value;readLink(v).e?mark('',HINT):mark('ok','Link accepted.')};
+$('link').onpaste=()=>setTimeout(()=>{const q=readLink($('link').value);if(q.e){mark('bad',q.e);$('link').select()}});
+function openGate(){loadPosts();armed=false;gone=spent=0;clearTimeout(net);$('gt').textContent='Your 2027 is ready';$('s1').hidden=false;$('s2').hidden=true;$('back').hidden=true;$('link').value='';mark('',HINT);$('gate').showModal();$(touch?'gt':'link').focus()}
+function unlock(){if(unlocked)return;unlocked=true;store.set('horoscope-open','1');store.del('horoscope-wait');if($('gate').open)$('gate').close();reveal()}
+$('s1').onsubmit=e=>{e.preventDefault();const q=readLink($('link').value);if(q.e){mark('bad',q.e);$('link').select();return}follow()};
+function follow(soon){$('gt').textContent='One follow and you see it';$('ask').textContent=`Follow @${ACCOUNT} on X and come back here.`;$('follow').textContent=`Follow @${ACCOUNT}`;$('follow').href='https://x.com/intent/follow?screen_name='+ACCOUNT;$('soon').hidden=!soon;$('soon').textContent=soon?`That was too quick. Open X again, make sure you follow @${ACCOUNT}, then come back.`:'';$('s1').hidden=true;$('s2').hidden=false;$('back').hidden=true;if(!$('gate').open)$('gate').showModal();$('follow').focus()}
+$('follow').addEventListener('click',()=>{armed=true;gone=0;store.set('horoscope-wait',JSON.stringify({m:$('mo').value,d:$('da').value,spent,at:Date.now()}));clearTimeout(net);net=setTimeout(()=>{if(armed&&!gone&&!document.hidden)$('back').hidden=false},20000)});// only if the browser never told us the visitor left
+const leave=()=>{if(armed&&!gone)gone=Date.now()},returned=()=>{if(!armed||!gone||document.hidden)return;spent+=Date.now()-gone;gone=0;armed=false;clearTimeout(net);if(spent>=AWAY)unlock();else{store.del('horoscope-wait');follow(true)}};
+addEventListener('blur',leave);addEventListener('pagehide',leave);addEventListener('focus',returned);addEventListener('pageshow',returned);document.addEventListener('visibilitychange',()=>document.hidden?leave():returned());
+$('back').onclick=unlock;$('gate').addEventListener('close',()=>{armed=false;clearTimeout(net)});
+for(const b of document.querySelectorAll('.shut'))b.onclick=()=>b.closest('dialog').close();
+/* phones: keep the post link field above the on-screen keyboard */
+const vv=window.visualViewport;if(vv){const f=()=>{if(vv.scale>1.01)return;const s=document.documentElement;s.style.setProperty('--vh',Math.round(vv.height)+'px');s.style.setProperty('--vt',Math.max(0,Math.round(vv.offsetTop))+'px');s.classList.toggle('kb',touch&&s.clientHeight-vv.height>120)};vv.addEventListener('resize',f);vv.addEventListener('scroll',f);f()}
+loadPosts();
+// X opened in this same tab and the page was reloaded on the way back
+try{const w=JSON.parse(store.get('horoscope-wait'));if(w&&!unlocked&&w.m!==''&&w.d&&Date.now()-w.at<36e5){$('mo').value=w.m;days();$('da').value=w.d;spent=(w.spent||0)+Date.now()-w.at;store.del('horoscope-wait');if(spent>=AWAY)unlock();else follow(true)}}catch{}
+</script></body></html>
