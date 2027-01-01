@@ -310,30 +310,60 @@ function frame(c, i, x, y, w, h) {
 }
 const FONT = '"Bricolage Grotesque", ui-rounded, "Segoe UI", system-ui, sans-serif';
 
-// The picture to save and post: the frame, the match and the name, three bars and a line.
+// The picture to save and post: the winner framed on the wheel, between the neighbours, and the verdict under it.
+const beside = [-2, -1, 1, 2];
+function wheel(c, i) {
+  const mid = 1600, w = 232, h = 340, step = (w + 14) / mid;
+  c.fillStyle = grain(c); c.fillRect(0, 0, 1080, 1350);
+  c.save();
+  c.translate(540, 390 + mid);
+  const ring = (r, width, paint) => { c.strokeStyle = paint; c.lineWidth = width; c.beginPath(); c.arc(0, 0, r, 0, TAU); c.stroke(); };
+  ring(mid + h / 2 + 125, 150, "#2a0d04");
+  ring(mid + h / 2 + 196, 12, "#6a2a14");
+  ring(mid + h / 2 + 52, 20, "#8a5a0c"); ring(mid + h / 2 + 54, 6, "#f6d57c");
+  ring(mid - h / 2 - 22, 22, "#8a5a0c"); ring(mid - h / 2 - 20, 6, "#f6d57c");
+  for (let n = -5; n <= 5; n++) {
+    const a = (n + 0.5) * step * 0.72;
+    peg(c, Math.sin(a) * (mid + h / 2 + 118), -Math.cos(a) * (mid + h / 2 + 118), 17);
+  }
+  for (const k of [-3, ...beside, 3]) {
+    const image = load(small, "thumbs", person(i + k));
+    c.save(); c.rotate(k * step); c.translate(0, -mid);
+    c.fillStyle = "#1c0b02"; c.fillRect(-w / 2 - 7, -h / 2 - 7, w + 14, h + 14);
+    if (image.complete && image.naturalWidth) c.drawImage(image, -w / 2, -h / 2, w, h);
+    c.fillStyle = "#2a10004d"; c.fillRect(-w / 2, -h / 2, w, h);
+    c.restore();
+  }
+  c.restore();
+  const dusk = c.createLinearGradient(0, 640, 0, 960);
+  dusk.addColorStop(0, "#14070000"); dusk.addColorStop(1, "#140700f2");
+  c.fillStyle = dusk; c.fillRect(0, 640, 1080, 710);
+}
 function card(found) {
   const c = $("card").getContext("2d");
-  c.fillStyle = grain(c); c.fillRect(0, 0, 1080, 1350);
-  const dim = c.createRadialGradient(540, 420, 100, 540, 675, 900);
-  dim.addColorStop(0, "#0000"); dim.addColorStop(1, "#000c");
-  c.fillStyle = dim; c.fillRect(0, 0, 1080, 1350);
-  frame(c, found.person, 130, 60, 820, 780);
-  c.textBaseline = "alphabetic"; c.textAlign = "left"; c.fillStyle = "#fff6e6";
-  c.font = `800 210px ${FONT}`; c.fillText(`${found.match}%`, 70, 1040, 520);
-  c.textAlign = "right"; c.font = `800 76px ${FONT}`;
+  wheel(c, found.person);
+  frame(c, found.person, 245, 135, 590, 745);
+  c.textBaseline = "alphabetic"; c.textAlign = "left";
+  c.save(); c.shadowColor = "#000"; c.shadowBlur = 12;
+  c.fillStyle = "#fff6e6"; c.font = `800 46px ${FONT}`; c.fillText(`@${ACCOUNT}`, 48, 76);
+  c.restore();
+  c.fillStyle = "#fff6e6"; c.font = `800 230px ${FONT}`; c.fillText(`${found.match}%`, 46, 1080, 580);
+  c.textAlign = "right"; c.font = `800 84px ${FONT}`;
   const words = NAMES[found.person].split(" "), rest = words.slice(1).join(" ");
-  c.fillText(words[0], 1010, rest ? 950 : 1000, 400);
-  if (rest) c.fillText(rest, 1010, 1032, 400);
+  c.fillText(words[0], 1030, rest ? 990 : 1060, 380);
+  if (rest) c.fillText(rest, 1030, 1078, 380);
+  c.textAlign = "left";
   found.stats.forEach(([label, value], i) => {
-    const x = 70 + i * 325;
-    c.textAlign = "left"; c.fillStyle = "#fff6e6"; c.font = `800 60px ${FONT}`; c.fillText(`${value}%`, x, 1140);
-    c.font = `500 34px ${FONT}`; c.fillText(label, x, 1182);
-    c.fillStyle = "#ffffff30"; round(c, x, 1202, 285, 12, 6); c.fill();
-    c.fillStyle = gold(c, x, 0, x + 285, 0); round(c, x, 1202, 2.85 * value, 12, 6); c.fill();
+    const x = 50 + i * 340;
+    c.fillStyle = "#fff6e6"; c.font = `800 62px ${FONT}`; c.fillText(`${value}%`, x, 1166);
+    const after = c.measureText(`${value}%`).width + 10;
+    c.font = `500 34px ${FONT}`; c.fillText(label, x + after, 1166, 300 - after);
+    c.fillStyle = "#ffffff30"; round(c, x, 1188, 300, 12, 6); c.fill();
+    c.fillStyle = gold(c, x, 0, x + 300, 0); round(c, x, 1188, 3 * value, 12, 6); c.fill();
   });
-  c.fillStyle = "#fff6e6"; c.font = `500 40px ${FONT}`; c.fillText(found.line, 70, 1278, 940);
-  c.textAlign = "center"; c.fillStyle = "#fff6e699"; c.font = `600 28px ${FONT}`;
-  c.fillText(location.host.startsWith("localhost") ? `@${ACCOUNT} · just for fun` : `@${ACCOUNT} · ${location.host}`, 540, 1328, 940);
+  c.fillStyle = "#fff6e6"; c.font = `800 44px ${FONT}`; c.fillText(found.line, 50, 1262, 980);
+  c.textAlign = "center"; c.fillStyle = "#d9ae72"; c.font = `600 32px ${FONT}`;
+  c.fillText(location.host.startsWith("localhost") ? "just for fun" : location.host, 540, 1322, 980);
 }
 
 // The same result laid out for a wide screen: the portrait in its frame, the rest as text beside it.
@@ -391,7 +421,8 @@ function spin() {
         turn: Math.random() * TAU, spin: (Math.random() - 0.5) * 0.3, colour: ["#ffd66b", "#e0a53a", "#d3121f", "#fff4dc", "#ff8a5c"][Math.random() * 5 | 0] }));
     }
     setTimeout(async () => {
-      await load(full, "photos", found.person).decode().catch(() => {});
+      await Promise.all([load(full, "photos", found.person), ...beside.map((k) => load(small, "thumbs", person(found.person + k)))]
+        .map((image) => image.decode().catch(() => {})));
       card(found);
       wide(who.name, found);
       $("result").hidden = false;
@@ -443,12 +474,21 @@ async function copy(png) {
     return true;
   } catch { return false; /* this browser does not let a page copy a picture */ }
 }
+// "Post my result" first shows the picture; the button under it copies it and opens X.
+const onPhone = () => matchMedia("(pointer: coarse)").matches && !!navigator.canShare?.({ files: [new File([ready], "my-2027-crush.png", { type: "image/png" })] });
 $("post").addEventListener("click", async () => {
-  const text = $("result").dataset.text, png = picture(), copied = copy(png);
-  // A phone can hand the picture straight to the X app; elsewhere the post opens and the picture is saved.
-  ready = new File([await png], "my-2027-crush.png", { type: "image/png" });
-  if (matchMedia("(pointer: coarse)").matches && navigator.canShare?.({ files: [ready] })) {
-    try { await navigator.share({ files: [ready], text }); } catch { /* closed by the visitor */ }
+  ready = await picture();
+  URL.revokeObjectURL($("preview").src);
+  $("preview").src = URL.createObjectURL(ready);
+  $("send").textContent = onPhone() ? "Share it on X" : "Copy it and open X";
+  $("paste").textContent = onPhone() ? "The picture goes with your post." : "Press Ctrl+V in the post to add the picture.";
+  $("share").showModal();
+});
+$("send").addEventListener("click", async () => {
+  const text = $("result").dataset.text, copied = copy(ready);
+  // A phone can hand the picture straight to the X app.
+  if (onPhone()) {
+    try { await navigator.share({ files: [new File([ready], "my-2027-crush.png", { type: "image/png" })], text }); } catch { /* closed by the visitor */ }
     return;
   }
   const done = await copied;
@@ -458,6 +498,8 @@ $("post").addEventListener("click", async () => {
   $("paste").textContent = "The picture is saved: attach it to your post.";
   await save();
 });
+$("keep").addEventListener("click", save);
+$("share-close").addEventListener("click", () => $("share").close());
 
 size();
 addEventListener("load", () => { for (let i = 0; i < 4; i++) ahead(); });

@@ -155,6 +155,11 @@ h1 { color: #fff6e6; font-weight: 800; }
   .two .plain { min-height: 2.5rem; }
 }
 
-/* Pasting is for a computer; a phone hands the picture to the X app itself. */
-.paste { display: none; margin: 0.4rem 0 0; text-align: center; }
-@media (hover: hover) and (pointer: fine) { .paste { display: block; } }
+/* The picture before it is posted: a cream card. */
+#share { width: min(27rem, calc(100% - 1.5rem)); padding: 1.25rem; border: 3px solid #8a6a2a; background: #fff9ee; color: #2c1606; }
+#share h2 { margin: 0 2.75rem 0.75rem 0; font-size: clamp(1.25rem, 6vw, 1.6rem); font-weight: 800; text-align: left; }
+#share .close { background: #2c160614; color: #2c1606; }
+#preview { display: block; width: auto; max-width: 100%; max-height: calc(100dvh - 19.5rem); min-height: 12rem; margin: 0 auto 0.75rem; border-radius: 0.75rem; }
+#share .big { font-size: 1.25rem; }
+#share .small { color: #7a5c3c; font-size: 0.9rem; }
+.link { margin-top: 0.5rem; padding: 0.5rem; border: 0; background: none; color: #2c1606; font-weight: 800; text-decoration: underline; cursor: pointer; }

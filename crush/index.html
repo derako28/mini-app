@@ -28,7 +28,6 @@
 </form>
 <a class="credit" href="credits.html">Photo credits</a>
 <section id="result" hidden aria-live="polite">
-  <a class="nick over" href="https://x.com/lorenzofl0w" target="_blank" rel="noopener">@lorenzofl0w</a>
   <div class="reveal">
     <canvas id="card" width="1080" height="1350"></canvas>
     <canvas id="face" width="760" height="960"></canvas>
@@ -42,7 +41,6 @@
         <p class="line" id="line"></p>
       </div>
       <button class="big" id="post" type="button">Post my result</button>
-      <p class="small paste" id="paste">The picture gets copied: paste it into your post with Ctrl+V.</p>
       <div class="two">
         <button class="plain" id="save" type="button">Save picture</button>
         <button class="plain" id="again" type="button">Spin again</button>
@@ -50,6 +48,15 @@
     </div>
   </div>
 </section>
+
+<dialog id="share">
+  <button type="button" class="close" id="share-close" aria-label="Close">&times;</button>
+  <h2>Your picture is ready</h2>
+  <img id="preview" alt="Your result card">
+  <button type="button" class="big" id="send">Copy it and open X</button>
+  <p class="small" id="paste">Press Ctrl+V in the post to add the picture.</p>
+  <button type="button" class="link" id="keep">Save picture</button>
+</dialog>
 
 <dialog id="gate">
   <button type="button" class="close" id="gate-close" aria-label="Close">&times;</button>
