@@ -63,7 +63,7 @@ select{appearance:none;-webkit-appearance:none;color:var(--ink);border:0;border-
 #card{background:var(--paper);width:100%;text-align:left}.r{display:flex;align-items:center}.r+.r{border-top:2px solid #1f143017}.t{flex:none;border-radius:12px;overflow:hidden;text-align:center;aspect-ratio:1;display:grid;place-items:center}.t svg{width:62%;fill:var(--ink)}.bolt{background:#ffcf3f}.trap{background:var(--ink)}.trap svg{fill:#ffcf3f}
 #leaf{background:#fff;box-shadow:inset 0 0 0 2px #1f143026;align-content:space-between;line-height:1.1}#leaf i{width:100%;font-style:normal;font-weight:800;background:var(--bad);color:#fff}#leaf b{font:400 1em/1 var(--show)}#leaf span{font-weight:750}
 h3{font:800 1em/1.2 "Bricolage Grotesque",Arial,sans-serif;color:var(--bad)}.r p{font-weight:700;line-height:1.22;text-wrap:pretty}
-.cta{display:flex}#keep{background:var(--paper);color:var(--ink);gap:.5em}#keep svg{width:1.25em;fill:currentColor}
+.cta{display:flex}#keep,.whole{background:var(--paper);color:var(--ink);gap:.5em}#keep svg,.whole svg{width:1.25em;fill:currentColor}
 #share{background:var(--ink)}
 @media(min-aspect-ratio:1001/1000){
 #txt>.jump{display:none}.cta .jump{align-self:center;margin-left:calc(.6*var(--u));font-size:calc(1.6*var(--u))}
@@ -114,8 +114,8 @@ select{padding:0 24px 0 11px}#go{padding:0 15px;font-size:17px}
 .tag{display:block;width:fit-content;font-size:14px;font-weight:800;line-height:1.2;padding:4px 9px;border-radius:7px;margin:1px 0 6px;background:#fffaf0a8}.tag.no{background:var(--bad);color:#fff}.tag.yes{background:var(--ink);color:#ffcf3f}
 #match{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(16px,2vw,28px)}.mt{background:var(--p);border-radius:22px;display:grid;grid-template-columns:38% 1fr;gap:16px;align-items:center;overflow:hidden;min-height:230px;box-shadow:0 0 0 3px var(--ink)}.mt img{width:128%;height:auto;margin:14px -14% -22%;align-self:end}.mt div{padding:20px 20px 20px 0}.mt h3{color:var(--ink);font-size:16px}.mt b{display:block;font:400 clamp(28px,3vw,38px)/1.05 var(--show);margin:2px 0 8px}.mt p{font-size:17px;line-height:1.35;text-wrap:pretty}
 #luck{display:grid;grid-template-columns:repeat(4,1fr);background:var(--ink);color:var(--paper);border-radius:22px;margin-top:clamp(16px,2vw,28px);padding:22px clamp(18px,3vw,32px);gap:24px}#luck dt{font-weight:800;color:#ffcf3f;font-size:16px}#luck dd{margin:5px 0 0;font-weight:750;font-size:20px;line-height:1.25;text-wrap:balance}
-.end{display:grid;justify-items:center;gap:16px;text-align:center;margin-top:clamp(36px,5vw,60px)}.end .btn{min-height:58px;font-size:19px;padding:0 30px}
-@media(max-width:760px){#topics,#match{grid-template-columns:1fr}#months{grid-template:none/1fr;grid-auto-flow:row}.tp{padding:18px 0}.tp+.tp{border-top:2px solid #1f143017}#months li{grid-template-columns:62px 1fr}#months li>b{font-size:25px}#luck{grid-template-columns:1fr 1fr;gap:20px 16px}#luck dd{font-size:18px}.mt{min-height:200px}.end .btn{width:100%}}
+.end{display:grid;justify-items:center;gap:16px;text-align:center;margin-top:clamp(36px,5vw,60px)}.end .btn{min-height:58px;font-size:19px;padding:0 30px}#sky+.whole{margin-top:20px}.two{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+@media(max-width:760px){#topics,#match{grid-template-columns:1fr}#months{grid-template:none/1fr;grid-auto-flow:row}.tp{padding:18px 0}.tp+.tp{border-top:2px solid #1f143017}#months li{grid-template-columns:62px 1fr}#months li>b{font-size:25px}#luck{grid-template-columns:1fr 1fr;gap:20px 16px}#luck dd{font-size:18px}.mt{min-height:200px}.end .btn,.two{width:100%}}
 @media(max-width:350px){#luck{padding:20px 14px;gap:18px 10px}#luck dd{font-size:16px}.mt{gap:10px}.mt div{padding-right:12px}.mt b{font-size:23px}}
 /* windows */
 dialog{margin:auto;width:min(560px,calc(100vw - 28px));max-height:calc(var(--vh,100svh) - 24px);overflow-y:auto;border:0;border-radius:20px;padding:22px;background:var(--paper);color:var(--ink)}
@@ -150,12 +150,12 @@ dialog::backdrop{background:none}html:has(dialog[open]),html:has(dialog[open]) b
 <div class="cta"><button class="btn" id="share">Post my horoscope</button><button class="btn" id="keep"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 3h2.6v9.2l3.3-3.3 1.9 1.9L12 17.3l-6.5-6.5 1.9-1.9 3.3 3.3zM4 19h16v2.6H4z"/></svg><span>Download</span></button><a class="jump" href="#more">Full forecast <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 4h2.6v11.2l4.3-4.3 1.9 1.9L12 20.3l-7.5-7.5 1.9-1.9 4.3 4.3z"/></svg></a></div>
 </div></section>
 <section id="more" hidden><div class="in">
-<h2 id="mh"></h2><p id="sky"></p>
+<h2 id="mh"></h2><p id="sky"></p><button class="btn whole"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 3h2.6v9.2l3.3-3.3 1.9 1.9L12 17.3l-6.5-6.5 1.9-1.9 3.3 3.3zM4 19h16v2.6H4z"/></svg><span>Download full forecast</span></button>
 <div id="topics"></div>
 <h2>Month by month</h2><ol id="months"></ol>
 <h2>Your people</h2><div id="match"></div>
 <h2>Your luck, officially</h2><dl id="luck"></dl>
-<div class="end"><p>Real planets. Made-up consequences.</p><button class="btn" id="share2">Post my horoscope</button></div>
+<div class="end"><p>Real planets. Made-up consequences.</p><div class="two"><button class="btn" id="share2">Post my horoscope</button><button class="btn whole"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.7 3h2.6v9.2l3.3-3.3 1.9 1.9L12 17.3l-6.5-6.5 1.9-1.9 3.3 3.3zM4 19h16v2.6H4z"/></svg><span>Download full forecast</span></button></div></div>
 </div></section>
 </main>
 <dialog id="gate" aria-labelledby="gt"><div class="top"><h2 id="gt" tabindex="-1"></h2><button class="btn shut">Close</button></div>
@@ -181,7 +181,7 @@ function year(m,day){const d=DAYS.slice(0,m).reduce((a,b)=>a+b,0)+day-1,k=castOf
 
 /* the long forecast of the same birthday */
 function full(y){const d=DAYS.slice(0,y.m).reduce((a,b)=>a+b,0)+y.day-1,r=rank[d],f=FULL[y.c.id],two=(a,bit)=>{const[n,t]=a[r>>bit&1].split('|');return{n:+n,t}},best=(y.dm+1+Math.floor(hash(d,11)*11))%12;
- return{sky:f.year,topics:[['Love',two(f.love,0)],['Work',two(f.work,1)],['Money',two(f.money,2)],['Health',two(f.body,3)]],
+ return{sky:f.year,best:MONTHS[best],pal:f.best[0][0].toUpperCase()+f.best[0].slice(1),foe:f.worst[0][0].toUpperCase()+f.worst[0].slice(1),topics:[['Love',two(f.love,0)],['Work',two(f.work,1)],['Money',two(f.money,2)],['Health',two(f.body,3)]],
   months:MONTHS.map((m,i)=>i===y.dm?{tag:`Most dangerous day: ${m.slice(0,3)} ${y.dd}`,k:'no',t:y.warn}:i===best?{tag:'Your best month',k:'yes',t:BEST[(d*5+3)%BEST.length]}:{tag:SKY[i]||'',k:'',t:YEAR[i*7+Math.floor(hash(d,20+i)*7)]}),
   match:[['Best match',...f.best],['Keep your distance',...f.worst]],luck:Object.entries(LUCK).map(([k,a],i)=>[k,a[Math.floor(hash(d,40+i)*a.length)]])}}
 function fillFull(y){const f=full(y),h=(t,...k)=>{const e=document.createElement(t);e.append(...k);return e},c=(e,n)=>{e.className=n;return e};
@@ -234,7 +234,7 @@ $('hero').parentElement.addEventListener('click',e=>{if(e.target===$('hero'))hop
 /* ---------- the picture for the post ---------- */
 const B='Shrikhand,"Cooper Black",serif',U='"Bricolage Grotesque",Arial,sans-serif',INK='#1f1430',PAPER='#fffaf0';
 const load=()=>Promise.all([`400 90px ${B}`,`600 40px ${U}`,`800 40px ${U}`].map(f=>document.fonts.load(f))).catch(()=>{});
-async function picture(tall){const y=cur;await load();const W=tall?1080:1600,H=tall?1350:900,c=document.createElement('canvas'),g=c.getContext('2d');c.width=W;c.height=H;const im=new Image();im.src=src(y.c.id);await im.decode();
+async function picture(kind){const y=cur,f=full(y),tall=kind==='tall',long=kind==='long';await load();const W=kind==='wide'?1600:1080,H=long?7200:tall?1350:900,c=document.createElement('canvas'),g=c.getContext('2d');c.width=W;c.height=H;const im=new Image();im.src=src(y.c.id);await im.decode();const pals=long?await Promise.all(f.match.map(async m=>{const i=new Image();i.src=src(m[1]);await i.decode();return i})):[];
  g.fillStyle=COLOR[y.c.id];g.fillRect(0,0,W,H);
  const show=z=>`400 ${z}px ${B}`,txt=(z,w=700)=>`${w} ${z}px ${U}`;
  const wrap=(s,f,max)=>{g.font=f;const out=[];let l='';for(const w of s.split(' ')){const n=l?l+' '+w:w;if(g.measureText(n).width>max&&l){out.push(l);l=w}else l=n}out.push(l);return out};
@@ -247,30 +247,54 @@ async function picture(tall){const y=cur;await load();const W=tall?1080:1600,H=t
  /* the same card as on the page */
  const card=(x,yy,w,h,z,a,b)=>{g.fillStyle=PAPER;g.beginPath();g.roundRect(x,yy,w,h,30);g.fill();const R=(h-16)/3,tx=x+z+62;[['My most dangerous day',y.warn],['My superpower',y.power],['My trap',y.trap]].forEach(([t,s],i)=>{const top=yy+8+i*R,ty=top+(R-z)/2;if(i){g.fillStyle='#1f143017';g.fillRect(x+32,top-1,w-64,3)}i?icon(x+32,ty,z,i===2):page(x+32,ty,z);
   const f=txt(b,700),l=wrap(s,f,w-z-94),H=a*1.15+l.length*b*1.16;let q=top+(R-H)/2+a*.85;say(t,tx,q,z=>txt(z,800),a,w-z-94,'left','#c1121f');q+=b*1.16;for(const k of l){g.font=f;g.fillStyle=INK;g.textAlign='left';g.fillText(k,tx,q);q+=b*1.16}})};
- const foot='whatswaiting.cloud/horoscope  by @0xKlim_';
- if(tall){hero(-46,190,590);say('My 2027 Unhinged Horoscope',W/2,68,z=>txt(z,800),38,960,'center');say(y.sign,W/2,214,show,166,1000,'center');say(y.as,W/2,296,show,78,1000,'center');
-  say('My main character:',570,424,z=>txt(z,600),34,460);say(y.c.name,570,470,z=>txt(z,800),40,460);bubble(566,500,474,44);card(40,890,1000,404,98,27,33);say(foot,W/2,1330,z=>txt(z,750),26,960,'center')}
- else{hero(-10,-60,765);const x=770,w=780;say('My 2027 Unhinged Horoscope',x,62,z=>txt(z,800),32,w);say(y.sign,x-4,176,show,130,w);say(y.as,x,240,show,60,w);g.font=txt(30,600);const n='My main character: ',m=g.measureText(n).width;say(n,x,294,z=>txt(z,600),30,w);say(y.c.name,x+m,294,z=>txt(z,800),30,w-m);
-  const e=bubble(x,318,w,36);card(x,e+22,w,830-e-22,Math.min(92,(830-e-22)/3-24),25,30);say(foot,x,874,z=>txt(z,750),25,w)}
+
+ const box=(x,yy,w,h,color=PAPER,r=30)=>{g.fillStyle=color;g.beginPath();g.roundRect(x,yy,w,h,r);g.fill()};
+ const dots=(x,yy,n,r,gap,line)=>{for(let i=0;i<5;i++){g.beginPath();g.arc(x+r+i*gap,yy,r,0,7);if(i<n){g.fillStyle='#ffcf3f';g.fill()}g.lineWidth=2.5;g.strokeStyle=i<n?(line===PAPER?'#ffcf3f':line):line;g.stroke()}};
+ const para=(s,x,yy,z,lead,max,w=650,color=INK)=>{const k=txt(z,w);for(const l of wrap(s,k,max)){g.font=k;g.textAlign='left';g.fillStyle=color;g.fillText(l,x,yy);yy+=lead}return yy};
+ /* scores and facts from the long forecast, on a dark band */
+ const score=(x,yy,w)=>f.topics.forEach(([n,o],i)=>{say(n,x+i*w,yy,z=>txt(z,800),26,w-10,'left','#ffcf3f');dots(x+i*w,yy+25,o.n,10,26,PAPER)});
+ const fact=(t,v,x,yy,w)=>{say(t,x,yy,z=>txt(z,800),26,w,'left','#ffcf3f');say(v,x,yy+35,z=>txt(z,750),29,w,'left',PAPER,16)};
+ const excuse=f.luck[3][1],foot='whatswaiting.cloud/horoscope  by @0xKlim_';
+ const title=()=>{say('My 2027 Unhinged Horoscope',W/2,64,z=>txt(z,800),36,960,'center');say(y.sign,W/2,200,show,158,1000,'center');say(y.as,W/2,276,show,74,1000,'center')};
+ let end=H;
+ if(tall){hero(-4,188,486);title();say('My main character:',534,366,z=>txt(z,600),33,500);say(y.c.name,534,410,z=>txt(z,800),39,500);bubble(530,436,510,42);card(40,762,1000,348,88,25,31);
+  box(40,1126,1000,168,INK);score(72,1164,238);fact('Best month',f.best,72,1238,170);fact('Best match',f.pal,262,1238,200);fact('Lucky excuse',excuse,482,1238,530);say(foot,W/2,1330,z=>txt(z,750),26,960,'center')}
+ else if(!long){hero(86,-22,590);const x=770,w=790;say('My 2027 Unhinged Horoscope',x,54,z=>txt(z,800),30,w);say(y.sign,x-4,160,show,120,w);say(y.as,x,220,show,56,w);g.font=txt(29,600);const n='My main character: ',m=g.measureText(n).width;say(n,x,268,z=>txt(z,600),29,w);say(y.c.name,x+m,268,z=>txt(z,800),29,w-m);
+  const e=bubble(x,288,w,33);card(x,e+18,w,734-e-18,Math.min(84,(734-e-18)/3-20),23,28);
+  box(40,752,1520,98,INK);score(76,793,164);fact('Best month',f.best,746,790,160);fact('Best match',f.pal,922,790,180);fact('Lucky excuse',excuse,1120,790,410);say(foot,W/2,884,z=>txt(z,750),24,w,'center')}
+ else{/* the whole forecast, one long picture */
+  hero(-46,190,590);title();say('My main character:',570,424,z=>txt(z,600),34,460);say(y.c.name,570,470,z=>txt(z,800),40,460);bubble(566,500,474,44);card(40,890,1000,404,98,27,33);
+  let q=1400;const head=(t,gap=0)=>{q+=gap;say(t,40,q,show,70,1000);q+=58};
+  head(`${y.sign} in 2027`);q=para(f.sky,40,q,33,45,1000)+8;
+  const rows=f.topics.map(([n,o])=>({n,o,l:wrap(o.t,txt(31,650),936)})),h=rows.reduce((a,r)=>a+92+r.l.length*41,0)+8;box(40,q,1000,h);let u=q;rows.forEach((r,i)=>{if(i){g.fillStyle='#1f143017';g.fillRect(72,u-1,936,3)}say(r.n,72,u+50,z=>txt(z,800),35,500,'left','#c1121f');dots(846,u+39,r.o.n,13,34,INK);para(r.o.t,72,u+94,31,41,936);u+=92+r.l.length*41});q+=h;
+  head('Month by month',116);q-=22;f.months.forEach((m,i)=>{g.fillStyle='#1f143038';g.fillRect(40,q,1000,3);let t=q+46;say(MONTHS[i].slice(0,3),40,t+4,show,44,130);if(m.tag){g.font=txt(25,800);const w=g.measureText(m.tag).width;box(180,t-29,w+28,40,m.k==='no'?'#c1121f':m.k==='yes'?INK:'#fffaf0a8',10);say(m.tag,194,t,z=>txt(z,800),25,800,'left',m.k==='no'?'#fff':m.k==='yes'?'#ffcf3f':INK);t+=50}q=para(m.t,180,t,31,41,860)-8});
+  head('My people',100);f.match.forEach(([t,id,why],i)=>{box(40,q,1000,300,INK,34);g.save();g.beginPath();g.roundRect(44,q+4,992,292,30);g.clip();g.fillStyle=COLOR[id];g.fillRect(44,q+4,992,292);const z=fit(id);g.drawImage(pals[i],60+150-150*z[0],q+8+8,300*z[0],400*z[0]);g.restore();say(t,400,q+84,z=>txt(z,800),30,600);say(id[0].toUpperCase()+id.slice(1),398,q+144,show,60,600);para(why,400,q+192,30,39,610);q+=324});
+  head('My luck, officially',76);box(40,q-16,1000,230,INK);f.luck.forEach(([k,v],i)=>{const x=76+i%2*490,t=q+34+(i>>1)*100;say(k,x,t,z=>txt(z,800),27,440,'left','#ffcf3f');say(v,x,t+40,z=>txt(z,750),33,440,'left',PAPER,16)});q+=270;
+  say('Real planets. Made-up consequences.',W/2,q+6,z=>txt(z,650),29,960,'center');say(foot,W/2,q+56,z=>txt(z,800),31,960,'center');end=q+96;
+  const k=document.createElement('canvas');k.width=W;k.height=Math.min(H,Math.ceil(end));k.getContext('2d').drawImage(c,0,0);return new Promise(r=>k.toBlob(r,'image/png'))}
  return new Promise(r=>c.toBlob(r,'image/png'))}
 const PASTE=touch?'hold the text field and tap Paste':/Mac/.test(navigator.platform)?'press Cmd+V':'press Ctrl+V';
 const byWidth=()=>innerWidth<=768?'tall':'wide';let shape=byWidth(),picked=false,drawing=0,pic=null,shareURL='';
 async function draw(){const me=++drawing,y=cur;pic=null;for(const b of document.querySelectorAll('.seg button'))b.setAttribute('aria-pressed',b.dataset.f===shape);
  $('say').textContent='Drawing your picture...';$('cx').disabled=$('dl').disabled=true;$('ox').hidden=true;$('pic').removeAttribute('src');
- try{const p=await picture(shape==='tall');if(me!==drawing)return;pic=p;if($('pic').u)URL.revokeObjectURL($('pic').u);$('pic').src=$('pic').u=URL.createObjectURL(p);$('pic').alt=`My 2027 horoscope: ${y.sign} ${y.as}`;$('say').textContent=`The text is filled in for you. When X opens, ${PASTE} to add the picture.`;$('cx').disabled=$('dl').disabled=false}
+ try{const p=await picture(shape);if(me!==drawing)return;pic=p;if($('pic').u)URL.revokeObjectURL($('pic').u);$('pic').src=$('pic').u=URL.createObjectURL(p);$('pic').alt=`My 2027 horoscope: ${y.sign} ${y.as}`;$('say').textContent=`The text is filled in for you. When X opens, ${PASTE} to add the picture.`;$('cx').disabled=$('dl').disabled=false}
  catch{if(me!==drawing)return;$('say').textContent='The picture didn’t work this time. You can still post the text.';$('ox').hidden=false}}
 for(const a of document.querySelectorAll('.jump'))a.onclick=e=>{e.preventDefault();$('more').scrollIntoView({behavior:calm?'instant':'smooth'})};
 $('share').onclick=$('share2').onclick=()=>{if(!picked)shape=byWidth();$('post').showModal();draw()};
 for(const b of document.querySelectorAll('.seg button'))b.onclick=()=>{picked=true;if(b.dataset.f!==shape){shape=b.dataset.f;draw()}};
 /* an iPhone cannot download from a page inside an app: it gets the share sheet with Save Image, or a picture to hold */
 const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1;
-async function save(blob=pic){if(ios){const f=new File([blob],'my-2027-horoscope.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]}))try{await navigator.share({files:[f]});return'ok'}catch(e){if(e.name==='AbortError')return'ok'}return'hold'}
- const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-2027-horoscope.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return'ok'}
+async function save(blob=pic,name='my-2027-horoscope.png'){if(ios){const f=new File([blob],name,{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]}))try{await navigator.share({files:[f]});return'ok'}catch(e){if(e.name==='AbortError')return'ok'}return'hold'}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return'ok'}
 const HOLD='Hold the picture, then tap Save to Photos.';
 $('dl').onclick=async()=>{if(await save()==='hold')$('say').textContent=HOLD};
 /* the picture is made ahead of time, so that the button works at once */
-let ahead={};const make=()=>{const k=cur.who+byWidth();if(ahead.k!==k)ahead={k,p:picture(byWidth()==='tall')};return ahead.p};
+let ahead={};const make=()=>{const k=cur.who+byWidth();if(ahead.k!==k)ahead={k,p:picture(byWidth())};return ahead.p};
 $('keep').onclick=async()=>{const t=$('keep').lastChild;$('keep').disabled=true;try{const r=await save(await make());if(r==='hold'){shape=byWidth();$('post').showModal();await draw();$('say').textContent=HOLD}else if(!ios){t.textContent='Saved';setTimeout(()=>t.textContent='Download',1800)}}catch{ahead={};t.textContent='Try again'}$('keep').disabled=false};
+/* the long picture is made once the long forecast is on screen */
+let whole={};const makeWhole=()=>{if(whole.k!==cur.who)whole={k:cur.who,p:picture('long')};return whole.p};
+new IntersectionObserver(e=>{if(cur&&e.some(x=>x.isIntersecting))makeWhole().catch(()=>whole={})}).observe($('topics'));
+for(const w of document.querySelectorAll('.whole'))w.onclick=async()=>{const t=w.lastChild,was='Download full forecast';w.disabled=true;try{const p=await makeWhole(),r=await save(p,`${cur.sign.toLowerCase()}-2027-forecast.png`);if(r==='hold'){$('post').showModal();await draw();pic=p;URL.revokeObjectURL($('pic').u);$('pic').src=$('pic').u=URL.createObjectURL(p);$('say').textContent=HOLD}else if(!ios){t.textContent='Saved';setTimeout(()=>t.textContent=was,1800)}}catch{whole={};t.textContent='Try again'}w.disabled=false};
 $('cx').onclick=async()=>{let ok=true;try{await navigator.clipboard.write([new ClipboardItem({'image/png':pic})])}catch{ok=false;await save()}
  $('say').textContent=ok?`Picture copied. In X, ${PASTE}.`:ios?'Your browser blocked copying. Save the picture, then attach it in X.':'Your browser blocked copying, so the picture was downloaded. Attach it in X.';const w=open(shareURL,'_blank');if(w)w.opener=null;else $('ox').hidden=false};
 
@@ -278,7 +302,9 @@ $('cx').onclick=async()=>{let ok=true;try{await navigator.clipboard.write([new C
 const ACCOUNT='0xKlim_',AWAY=7000;
 let QUOTE='__QUOTE__',POSTS=new Set('__POSTS__'.split(' '));
 async function loadPosts(){try{const r=await fetch('/data/horoscope.json',{cache:'no-store'});if(!r.ok)return;const d=await r.json(),ok=v=>/^\d{15,19}$/.test(v);if(d.quote!==''&&!ok(d.quote)||!Array.isArray(d.posts))return;QUOTE=d.quote;POSTS=new Set([...d.posts,QUOTE].filter(ok));shareText()}catch{}}
-function shareText(){if(!cur)return;$('ox').href=shareURL='https://x.com/intent/post?text='+encodeURIComponent(`My 2027: ${cur.sign} ${cur.as}.\n\nMost dangerous day: ${cur.date}.\n${cur.warn}\n\nWhat did you get?`)+'&url='+encodeURIComponent(QUOTE?`https://x.com/${ACCOUNT}/status/${QUOTE}`:'https://whatswaiting.cloud/horoscope/')}
+function postText(y){const f=full(y),join=a=>a.filter(Boolean).join('\n'),make=(m,b)=>join([`My 2027: ${y.sign} ${y.as}.`,'',f.topics.map(([n,o],i)=>`${i?n.toLowerCase():n} ${o.n}/5`).join(', '),b&&`Best month: ${f.best}`,m&&`Best match: ${f.pal}. Avoid: ${f.foe}`,'',`Most dangerous day: ${y.date}.`,y.warn,'','What did you get?']).replace('.\nLove','.\n\nLove').replace('\nMost','\n\nMost').replace('\nWhat did','\n\nWhat did');
+ return[[1,1],[1,0],[0,1],[0,0]].map(a=>make(...a)).find(t=>t.length<=256)||make(0,0)}
+function shareText(){if(!cur)return;$('ox').href=shareURL='https://x.com/intent/post?text='+encodeURIComponent(postText(cur))+'&url='+encodeURIComponent(QUOTE?`https://x.com/${ACCOUNT}/status/${QUOTE}`:'https://whatswaiting.cloud/horoscope/')}
 const store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}},del:k=>{try{localStorage.removeItem(k)}catch{}}};
 // #reset forgets this visitor, for trying the whole path again
 if(location.hash==='#reset'){store.del('horoscope-open');store.del('horoscope-wait');try{history.replaceState(null,'',location.pathname+location.search)}catch{}}
