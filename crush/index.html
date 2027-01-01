@@ -53,7 +53,7 @@
   <button type="button" class="close" id="share-close" aria-label="Close">&times;</button>
   <h2>Your picture is ready</h2>
   <img id="preview" alt="Your result card">
-  <button type="button" class="big" id="send">Copy it and open X</button>
+  <a class="big" id="send" href="https://x.com/intent/post" target="_blank" rel="noopener noreferrer">Copy it and open X</a>
   <p class="small" id="paste">Press Ctrl+V in the post to add the picture.</p>
   <button type="button" class="link" id="keep">Save picture</button>
 </dialog>
@@ -65,7 +65,10 @@
   <div id="first">
     <p>Paste the link of the @lorenzofl0w post that brought you here.</p>
     <a class="open" id="open-post" href="https://x.com/lorenzofl0w/status/2139084910392754250" target="_blank" rel="noopener noreferrer">Open the post</a>
-    <input id="link" inputmode="url" autocomplete="off" spellcheck="false" placeholder="x.com/lorenzofl0w/status/&hellip;" aria-label="Post link">
+    <div class="link-row">
+      <input id="link" inputmode="url" autocomplete="off" spellcheck="false" placeholder="x.com/lorenzofl0w/status/&hellip;" aria-label="Post link">
+      <button type="button" id="paste-link">Paste</button>
+    </div>
     <p class="small" id="note">On X tap Share, then Copy link.</p>
     <button type="button" class="big" id="next" disabled>Next</button>
   </div>

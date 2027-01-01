@@ -398,6 +398,8 @@ function spin() {
   winner = -1;
   document.body.classList.add("spinning");
   document.activeElement?.blur();
+  document.body.classList.remove("typing");
+  scrollTo(0, 0);
   const found = pick(who), from = angle % PERIOD;
   load(full, "photos", found.person);
   // Six full turns or more, then the chosen card stops under the pointer.
@@ -443,6 +445,14 @@ $("form").addEventListener("submit", (e) => {
   if (kept.get("crush-unlocked") === "yes") spin();
   else $("gate").showModal();
 });
+// While the form is being filled in on a phone, it stays clear of the keyboard (see the style).
+$("form").addEventListener("focusin", (e) => { if (e.target.matches("input")) document.body.classList.add("typing"); });
+// A moment's wait: a tap on "Spin" has to land before the form goes back down.
+$("form").addEventListener("focusout", () => setTimeout(() => {
+  if ($("form").contains(document.activeElement)) return;
+  document.body.classList.remove("typing");
+  scrollTo(0, 0);
+}, 350));
 // A flick of the wheel spins it too.
 let grabbed = null;
 stage.addEventListener("pointerdown", (e) => { grabbed = e.clientX; });
@@ -475,28 +485,24 @@ async function copy(png) {
   } catch { return false; /* this browser does not let a page copy a picture */ }
 }
 // "Post my result" first shows the picture; the button under it copies it and opens X.
-const onPhone = () => matchMedia("(pointer: coarse)").matches && !!navigator.canShare?.({ files: [new File([ready], "my-2027-crush.png", { type: "image/png" })] });
+const onPhone = () => matchMedia("(pointer: coarse)").matches;
 $("post").addEventListener("click", async () => {
   ready = await picture();
   URL.revokeObjectURL($("preview").src);
   $("preview").src = URL.createObjectURL(ready);
-  $("send").textContent = onPhone() ? "Share it on X" : "Copy it and open X";
-  $("paste").textContent = onPhone() ? "The picture goes with your post." : "Press Ctrl+V in the post to add the picture.";
+  $("send").href = `https://x.com/intent/post?text=${encodeURIComponent($("result").dataset.text)}`;
+  $("paste").textContent = onPhone() ? "In the post, hold your finger and choose Paste to add the picture." : "Press Ctrl+V in the post to add the picture.";
   $("share").showModal();
 });
-$("send").addEventListener("click", async () => {
-  const text = $("result").dataset.text, copied = copy(ready);
-  // A phone can hand the picture straight to the X app.
-  if (onPhone()) {
-    try { await navigator.share({ files: [new File([ready], "my-2027-crush.png", { type: "image/png" })], text }); } catch { /* closed by the visitor */ }
-    return;
-  }
+$("send").addEventListener("click", async (e) => {
+  const copied = copy(ready);
+  // A phone only follows a link that was tapped, not a window opened a moment later: there the link does it by itself.
+  if (!onPhone()) e.preventDefault();
   const done = await copied;
-  window.open(`https://x.com/intent/post?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+  if (!onPhone()) window.open($("send").href, "_blank", "noopener,noreferrer");
   if (done) return;
-  // Not copied: the picture is saved as a file instead.
-  $("paste").textContent = "The picture is saved: attach it to your post.";
-  await save();
+  $("paste").textContent = "Could not copy. Tap Save picture and attach it to your post.";
+  if (!onPhone()) await save();
 });
 $("keep").addEventListener("click", save);
 $("share-close").addEventListener("click", () => $("share").close());
@@ -513,6 +519,22 @@ $("link").addEventListener("input", () => {
   $("next").disabled = !right;
   $("note").classList.toggle("wrong", !!text && !right);
   $("note").textContent = right ? "Got it. Press Next." : text ? `That is not a link to a post of @${ACCOUNT}.` : "On X tap Share, then Copy link.";
+});
+// A phone shows no keyboard for the link: it is pasted with the button, or by holding the field.
+if (matchMedia("(pointer: coarse)").matches) $("link").inputMode = "none";
+// A button for the link, for phones where the field's own "Paste" does not come up.
+$("paste-link").addEventListener("click", async () => {
+  let text = "";
+  try { text = (await navigator.clipboard.readText()).trim(); } catch { /* not allowed, or this browser cannot */ }
+  if (!text) {
+    $("note").classList.add("wrong");
+    $("note").textContent = "Could not read the clipboard. Hold the field and choose Paste.";
+    $("link").focus();
+    return;
+  }
+  // Only the link is taken, if other words came with it.
+  $("link").value = text.match(/\S*(x|twitter)\.com\/\S+/i)?.[0] ?? text;
+  $("link").dispatchEvent(new Event("input"));
 });
 function second() {
   $("first").hidden = true;

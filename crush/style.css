@@ -163,3 +163,19 @@ h1 { color: #fff6e6; font-weight: 800; }
 #share .big { font-size: 1.25rem; }
 #share .small { color: #7a5c3c; font-size: 0.9rem; }
 .link { margin-top: 0.5rem; padding: 0.5rem; border: 0; background: none; color: #2c1606; font-weight: 800; text-decoration: underline; cursor: pointer; }
+
+/* The link field with its Paste button. */
+.link-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.5rem; margin-bottom: 0.55rem; }
+.link-row input { margin: 0; -webkit-user-select: text; user-select: text; }
+#paste-link { min-height: 3rem; padding: 0 1rem; border: 0; border-radius: 0.85rem; background: #fff6e6; color: #2c1606; font-weight: 800; font-size: 1rem; cursor: pointer; }
+/* On a phone the window stands at the top, clear of the keyboard: lower down iOS misplaces the cursor and its menu. */
+@media (pointer: coarse) { #gate { margin-top: 0.75rem; margin-bottom: auto; } }
+
+/* iOS draws the cursor and the "Paste" menu in the wrong place when a field sits in a moved, fixed box that the keyboard
+   covers. So the form is centred without a shift, and on a phone it goes to the top while it is being filled in. */
+.panel { left: 0; right: 0; margin-inline: auto; translate: none; }
+body.spinning .panel { translate: 0 130%; }
+@media (pointer: coarse) {
+  body.typing .panel { top: calc(0.75rem + env(safe-area-inset-top)); bottom: auto; transition: none; }
+  body.typing header, body.typing .credit, body.typing #sound { visibility: hidden; }
+}
